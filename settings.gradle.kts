@@ -1,0 +1,26 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode = RepositoriesMode.FAIL_ON_PROJECT_REPOS
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "android-accelerator"
+
+// One folder per Part, one Gradle module per chapter topic or lab.
+include(":part-00-orientation:ch02-search-presenter")
+include(":part-00-orientation:ch03-ecosystem-app")
+include(":part-01-kotlin-jvm:ch01-examples")
+include(":part-01-kotlin-jvm:ch01-fragment-lazy")
+include(":part-01-kotlin-jvm:ch01-util-zoo")
+include(":part-03-os-internals:ch04-examples")
+include(":part-03-os-internals:ch04-mini-looper")
