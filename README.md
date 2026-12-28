@@ -67,6 +67,16 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 2.3 | [`part-02-coroutines/ch03-main-dispatcher`](part-02-coroutines/ch03-main-dispatcher) | How `Dispatchers.Main` and `delay()` use a Handler, tested with Robolectric |
 | 2.3 | [`part-02-coroutines/ch03-mini-coroutine-start`](part-02-coroutines/ch03-mini-coroutine-start) | 🛠️ Lab: starter code |
 | 2.3 | [`part-02-coroutines/ch03-mini-coroutine-solution`](part-02-coroutines/ch03-mini-coroutine-solution) | 🛠️ Lab: finished |
+| 2.4 | [`part-02-coroutines/ch04-examples`](part-02-coroutines/ch04-examples) | Operators, `flowOn`, combining, typeahead, backpressure, `callbackFlow` and your own `map`, tested with a virtual clock |
+| 2.4 | [`part-02-coroutines/ch04-typeahead-start`](part-02-coroutines/ch04-typeahead-start) | 🛠️ Lab: starter code |
+| 2.4 | [`part-02-coroutines/ch04-typeahead-solution`](part-02-coroutines/ch04-typeahead-solution) | 🛠️ Lab: finished |
+| 2.5 | [`part-02-coroutines/ch05-examples`](part-02-coroutines/ch05-examples) | `StateFlow`, `SharedFlow`, channels, `stateIn` and one-off events: every claim is a test |
+| 2.5 | [`part-02-coroutines/ch05-android-collect`](part-02-coroutines/ch05-android-collect) | Collecting with the lifecycle, in Views and Compose, tested with Robolectric |
+| 2.5 | [`part-02-coroutines/ch05-checkout-start`](part-02-coroutines/ch05-checkout-start) | 🛠️ Lab: starter code |
+| 2.5 | [`part-02-coroutines/ch05-checkout-solution`](part-02-coroutines/ch05-checkout-solution) | 🛠️ Lab: finished |
+| 2.6 | [`part-02-coroutines/ch06-examples`](part-02-coroutines/ch06-examples) | `Mutex`, `Semaphore`, one counter in three ways, a token store, an actor and a pipeline |
+| 2.6 | [`part-02-coroutines/ch06-single-flight-start`](part-02-coroutines/ch06-single-flight-start) | 🛠️ Lab: starter code |
+| 2.6 | [`part-02-coroutines/ch06-single-flight-solution`](part-02-coroutines/ch06-single-flight-solution) | 🛠️ Lab: finished |
 | 3.4 | [`part-03-os-internals/ch04-examples`](part-03-os-internals/ch04-examples) | Handler, `HandlerThread` and idle-handler examples |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-start`](part-03-os-internals/ch04-mini-looper-start) | 🛠️ Lab: starter code |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-solution`](part-03-os-internals/ch04-mini-looper-solution) | 🛠️ Lab: finished |
