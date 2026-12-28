@@ -46,6 +46,16 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 1.3 | [`part-01-kotlin-jvm/ch03-examples`](part-01-kotlin-jvm/ch03-examples) | Lambda, inline, delegation and Java-interop examples, with tests that check the generated code |
 | 1.3 | [`part-01-kotlin-jvm/ch03-bytecode-start`](part-01-kotlin-jvm/ch03-bytecode-start) | 🛠️ Lab: starter code |
 | 1.3 | [`part-01-kotlin-jvm/ch03-bytecode-solution`](part-01-kotlin-jvm/ch03-bytecode-solution) | 🛠️ Lab: finished |
+| 1.4 | [`part-01-kotlin-jvm/ch04-examples`](part-01-kotlin-jvm/ch04-examples) | Kotlin 2.x examples: guards, context parameters, backing fields, smart casts |
+| 1.4 | [`part-01-kotlin-jvm/ch04-upgrade-start`](part-01-kotlin-jvm/ch04-upgrade-start) | 🛠️ Lab: starter code |
+| 1.4 | [`part-01-kotlin-jvm/ch04-upgrade-solution`](part-01-kotlin-jvm/ch04-upgrade-solution) | 🛠️ Lab: finished |
+| 1.5 | [`part-01-kotlin-jvm/ch05-examples`](part-01-kotlin-jvm/ch05-examples) | Races, locks, thread pools, singletons and map internals, with tests that show each bug |
+| 1.5 | [`part-01-kotlin-jvm/ch05-counter-start`](part-01-kotlin-jvm/ch05-counter-start) | 🛠️ Lab: starter code |
+| 1.5 | [`part-01-kotlin-jvm/ch05-counter-solution`](part-01-kotlin-jvm/ch05-counter-solution) | 🛠️ Lab: finished |
+| 1.6 | [`part-01-kotlin-jvm/ch06-examples`](part-01-kotlin-jvm/ch06-examples) | Reference types, GC roots and a generational GC demo |
+| 1.6 | [`part-01-kotlin-jvm/ch06-activity-leaks`](part-01-kotlin-jvm/ch06-activity-leaks) | Five ways to leak an Activity, and the fixes, tested with Robolectric |
+| 1.6 | [`part-01-kotlin-jvm/ch06-leak-watcher-start`](part-01-kotlin-jvm/ch06-leak-watcher-start) | 🛠️ Lab: starter code |
+| 1.6 | [`part-01-kotlin-jvm/ch06-leak-watcher-solution`](part-01-kotlin-jvm/ch06-leak-watcher-solution) | 🛠️ Lab: finished |
 | 3.4 | [`part-03-os-internals/ch04-examples`](part-03-os-internals/ch04-examples) | Handler, `HandlerThread` and idle-handler examples |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-start`](part-03-os-internals/ch04-mini-looper-start) | 🛠️ Lab: starter code |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-solution`](part-03-os-internals/ch04-mini-looper-solution) | 🛠️ Lab: finished |
