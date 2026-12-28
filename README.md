@@ -77,6 +77,12 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 2.6 | [`part-02-coroutines/ch06-examples`](part-02-coroutines/ch06-examples) | `Mutex`, `Semaphore`, one counter in three ways, a token store, an actor and a pipeline |
 | 2.6 | [`part-02-coroutines/ch06-single-flight-start`](part-02-coroutines/ch06-single-flight-start) | 🛠️ Lab: starter code |
 | 2.6 | [`part-02-coroutines/ch06-single-flight-solution`](part-02-coroutines/ch06-single-flight-solution) | 🛠️ Lab: finished |
+| 2.7 | [`part-02-coroutines/ch07-examples`](part-02-coroutines/ch07-examples) | Virtual time, test dispatchers, Turbine, and tests that lie |
+| 2.7 | [`part-02-coroutines/ch07-search-tests-start`](part-02-coroutines/ch07-search-tests-start) | 🛠️ Lab: starter code |
+| 2.7 | [`part-02-coroutines/ch07-search-tests-solution`](part-02-coroutines/ch07-search-tests-solution) | 🛠️ Lab: finished |
+| 2.8 | [`part-02-coroutines/ch08-examples`](part-02-coroutines/ch08-examples) | RxJava 3 next to coroutines: threads, disposables, operators and bridges |
+| 2.8 | [`part-02-coroutines/ch08-strangler-start`](part-02-coroutines/ch08-strangler-start) | 🛠️ Lab: starter code |
+| 2.8 | [`part-02-coroutines/ch08-strangler-solution`](part-02-coroutines/ch08-strangler-solution) | 🛠️ Lab: finished |
 | 3.4 | [`part-03-os-internals/ch04-examples`](part-03-os-internals/ch04-examples) | Handler, `HandlerThread` and idle-handler examples |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-start`](part-03-os-internals/ch04-mini-looper-start) | 🛠️ Lab: starter code |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-solution`](part-03-os-internals/ch04-mini-looper-solution) | 🛠️ Lab: finished |
