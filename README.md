@@ -96,5 +96,11 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 3.4 | [`part-03-os-internals/ch04-examples`](part-03-os-internals/ch04-examples) | Handler, `HandlerThread` and idle-handler examples |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-start`](part-03-os-internals/ch04-mini-looper-start) | 🛠️ Lab: starter code |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-solution`](part-03-os-internals/ch04-mini-looper-solution) | 🛠️ Lab: finished |
+| 3.5 | [`part-03-os-internals/ch05-examples`](part-03-os-internals/ch05-examples) | DEX headers, garbage, reflection and class loaders, with tests for a device |
+| 3.5 | [`part-03-os-internals/ch05-first-launch-start`](part-03-os-internals/ch05-first-launch-start) | 🛠️ Lab: starter code |
+| 3.5 | [`part-03-os-internals/ch05-first-launch-solution`](part-03-os-internals/ch05-first-launch-solution) | 🛠️ Lab: finished |
+| 3.6 | [`part-03-os-internals/ch06-examples`](part-03-os-internals/ch06-examples) | Process states, trim events and causes of death, with tests for a device |
+| 3.6 | [`part-03-os-internals/ch06-coroner-start`](part-03-os-internals/ch06-coroner-start) | 🛠️ Lab: starter code |
+| 3.6 | [`part-03-os-internals/ch06-coroner-solution`](part-03-os-internals/ch06-coroner-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.

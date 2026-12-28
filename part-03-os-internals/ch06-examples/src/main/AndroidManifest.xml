@@ -1,0 +1,17 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <application android:name=".ProcessApp" android:label="Process examples">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".buggy.ProfileActivity" android:exported="true" />
+        <activity android:name=".fixed.ProfileActivity" android:exported="true" />
+        <service android:name=".SyncService" android:exported="true" />
+        <service android:name=".TimerService" android:exported="true" android:foregroundServiceType="shortService" />
+        <service android:name=".VictimService" android:exported="false" android:process=":victim" />
+    </application>
+</manifest>

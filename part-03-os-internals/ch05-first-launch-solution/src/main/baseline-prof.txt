@@ -1,0 +1,18 @@
+# The first screen: read the menu, and show it.
+HSPLcom/androidaccelerator/p03/ch05/menu/MainActivity;->**(**)**
+HSPLcom/androidaccelerator/p03/ch05/menu/MainActivityKt;->**(**)**
+HSPLcom/androidaccelerator/p03/ch05/menu/MenuParser;->**(**)**
+HSPLcom/androidaccelerator/p03/ch05/menu/MenuBoard;->**(**)**
+HSPLcom/androidaccelerator/p03/ch05/menu/Dish;->**(**)**
+Lcom/androidaccelerator/p03/ch05/menu/MainActivity;
+Lcom/androidaccelerator/p03/ch05/menu/MenuParser;
+Lcom/androidaccelerator/p03/ch05/menu/MenuBoard;
+Lcom/androidaccelerator/p03/ch05/menu/Dish;
+
+# What this code calls in the Kotlin library. It's in our APK, too, so nobody else has compiled it.
+HSPLkotlin/text/**->**(**)**
+HSPLkotlin/collections/**->**(**)**
+HSPLkotlin/comparisons/**->**(**)**
+HSPLkotlin/sequences/**->**(**)**
+HSPLkotlin/ranges/**->**(**)**
+HSPLkotlin/jvm/internal/**->**(**)**
