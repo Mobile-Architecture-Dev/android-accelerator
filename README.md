@@ -10,22 +10,24 @@ cd android-accelerator
 ./gradlew build
 ```
 
-You need JDK 17 or newer and the Android SDK. Android Studio brings both. If the build asks for a missing SDK platform, install it in the SDK Manager. `main` always builds, and it contains the finished labs.
+You need JDK 17 or newer and the Android SDK. Android Studio brings both. If the build asks for a missing SDK platform, install it in the SDK Manager. `main` always builds, and it contains the starter code and the finished version of every lab.
 
 ## Do a lab
 
-Each lab has two branches:
+Each lab has two folders next to each other:
 
-| Branch | Contains |
+| Folder | Contains |
 |---|---|
-| `pXX-chYY-lab-start` | The starter code |
-| `pXX-chYY-lab-solution` | The finished lab |
+| `chCC-<lab>-start` | The starter code. Work here |
+| `chCC-<lab>-solution` | The finished lab |
 
 ```bash
-git switch p01-ch01-lab-start
-git switch -c my-p01-ch01          # work on your own branch
-git diff origin/p01-ch01-lab-solution     # compare when you're done
+git switch -c my-labs              # keep your work on your own branch
+./gradlew :part-03-os-internals:ch04-mini-looper-start:test
+git diff --no-index part-03-os-internals/ch04-mini-looper-start/src part-03-os-internals/ch04-mini-looper-solution/src
 ```
+
+Some starter tests fail until you finish the lab. `./gradlew build` skips those, so run them by name as shown above.
 
 ## What's inside
 
@@ -36,8 +38,10 @@ git diff origin/p01-ch01-lab-solution     # compare when you're done
 | 0.3 | [`part-00-orientation/ch03-ecosystem-app`](part-00-orientation/ch03-ecosystem-app) | Small app: Compose BOM, AGP 9 setup, minor-release API check |
 | 1.1 | [`part-01-kotlin-jvm/ch01-examples`](part-01-kotlin-jvm/ch01-examples) | Kotlin examples, one package per section |
 | 1.1 | [`part-01-kotlin-jvm/ch01-fragment-lazy`](part-01-kotlin-jvm/ch01-fragment-lazy) | The Fragment `lazy` trap from 1.1.6 |
-| 1.1 | [`part-01-kotlin-jvm/ch01-util-zoo`](part-01-kotlin-jvm/ch01-util-zoo) | 🛠️ Lab: `p01-ch01-lab-start` / `p01-ch01-lab-solution` |
+| 1.1 | [`part-01-kotlin-jvm/ch01-util-zoo-start`](part-01-kotlin-jvm/ch01-util-zoo-start) | 🛠️ Lab: starter code |
+| 1.1 | [`part-01-kotlin-jvm/ch01-util-zoo-solution`](part-01-kotlin-jvm/ch01-util-zoo-solution) | 🛠️ Lab: finished |
 | 3.4 | [`part-03-os-internals/ch04-examples`](part-03-os-internals/ch04-examples) | Handler, `HandlerThread` and idle-handler examples |
-| 3.4 | [`part-03-os-internals/ch04-mini-looper`](part-03-os-internals/ch04-mini-looper) | 🛠️ Lab: `p03-ch04-lab-start` / `p03-ch04-lab-solution` |
+| 3.4 | [`part-03-os-internals/ch04-mini-looper-start`](part-03-os-internals/ch04-mini-looper-start) | 🛠️ Lab: starter code |
+| 3.4 | [`part-03-os-internals/ch04-mini-looper-solution`](part-03-os-internals/ch04-mini-looper-solution) | 🛠️ Lab: finished |
 
-Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo:test`.
+Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
