@@ -21,6 +21,7 @@ import com.androidaccelerator.p01.ch04.s3_k2.Podcast
 import com.androidaccelerator.p01.ch04.s3_k2.Song
 import com.androidaccelerator.p01.ch04.s3_k2.subtitle
 import com.androidaccelerator.p01.ch04.s4_policy.suggestions
+import com.androidaccelerator.p01.ch04.s2_context.fixed.ShoppingCart as FixedCart
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -93,6 +94,11 @@ class ClaimsTest {
         val snapshot = cart.items
         cart.add("Tea")
         assertEquals(2, snapshot.size)              // it's a live view, not a copy
+
+        val fixed = FixedCart().apply { add("Mug") }
+        val before = fixed.items.value
+        fixed.add("Tea")
+        assertEquals(listOf("Mug") to listOf("Mug", "Tea"), before to fixed.items.value)
     }
 
     @Test
