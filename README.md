@@ -56,6 +56,17 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 1.6 | [`part-01-kotlin-jvm/ch06-activity-leaks`](part-01-kotlin-jvm/ch06-activity-leaks) | Five ways to leak an Activity, and the fixes, tested with Robolectric |
 | 1.6 | [`part-01-kotlin-jvm/ch06-leak-watcher-start`](part-01-kotlin-jvm/ch06-leak-watcher-start) | 🛠️ Lab: starter code |
 | 1.6 | [`part-01-kotlin-jvm/ch06-leak-watcher-solution`](part-01-kotlin-jvm/ch06-leak-watcher-solution) | 🛠️ Lab: finished |
+| 2.1 | [`part-02-coroutines/ch01-examples`](part-02-coroutines/ch01-examples) | Suspending vs blocking, builders, scopes, dispatchers and parallel loading, tested with a virtual clock |
+| 2.1 | [`part-02-coroutines/ch01-android-scopes`](part-02-coroutines/ch01-android-scopes) | `Main` vs `Main.immediate`, `viewModelScope` and `lifecycleScope`, tested with Robolectric |
+| 2.1 | [`part-02-coroutines/ch01-dashboard-start`](part-02-coroutines/ch01-dashboard-start) | 🛠️ Lab: starter code |
+| 2.1 | [`part-02-coroutines/ch01-dashboard-solution`](part-02-coroutines/ch01-dashboard-solution) | 🛠️ Lab: finished |
+| 2.2 | [`part-02-coroutines/ch02-examples`](part-02-coroutines/ch02-examples) | Cancellation, exceptions, supervisors and scopes: each trap next to its fix |
+| 2.2 | [`part-02-coroutines/ch02-escape-room-start`](part-02-coroutines/ch02-escape-room-start) | 🛠️ Lab: starter code |
+| 2.2 | [`part-02-coroutines/ch02-escape-room-solution`](part-02-coroutines/ch02-escape-room-solution) | 🛠️ Lab: finished |
+| 2.3 | [`part-02-coroutines/ch03-examples`](part-02-coroutines/ch03-examples) | A state machine by hand, interceptors, the scheduler, callback wrappers and a cost demo |
+| 2.3 | [`part-02-coroutines/ch03-main-dispatcher`](part-02-coroutines/ch03-main-dispatcher) | How `Dispatchers.Main` and `delay()` use a Handler, tested with Robolectric |
+| 2.3 | [`part-02-coroutines/ch03-mini-coroutine-start`](part-02-coroutines/ch03-mini-coroutine-start) | 🛠️ Lab: starter code |
+| 2.3 | [`part-02-coroutines/ch03-mini-coroutine-solution`](part-02-coroutines/ch03-mini-coroutine-solution) | 🛠️ Lab: finished |
 | 3.4 | [`part-03-os-internals/ch04-examples`](part-03-os-internals/ch04-examples) | Handler, `HandlerThread` and idle-handler examples |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-start`](part-03-os-internals/ch04-mini-looper-start) | 🛠️ Lab: starter code |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-solution`](part-03-os-internals/ch04-mini-looper-solution) | 🛠️ Lab: finished |
