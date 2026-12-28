@@ -102,5 +102,11 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 3.6 | [`part-03-os-internals/ch06-examples`](part-03-os-internals/ch06-examples) | Process states, trim events and causes of death, with tests for a device |
 | 3.6 | [`part-03-os-internals/ch06-coroner-start`](part-03-os-internals/ch06-coroner-start) | 🛠️ Lab: starter code |
 | 3.6 | [`part-03-os-internals/ch06-coroner-solution`](part-03-os-internals/ch06-coroner-solution) | 🛠️ Lab: finished |
+| 3.7 | [`part-03-os-internals/ch07-examples`](part-03-os-internals/ch07-examples) | The same app with a native library for 4 KB and for 16 KB pages, its own installation data, and a script that offers seven APKs to the installer |
+| 3.7 | [`part-03-os-internals/ch07-apk-xray-start`](part-03-os-internals/ch07-apk-xray-start) | 🛠️ Lab: starter code |
+| 3.7 | [`part-03-os-internals/ch07-apk-xray-solution`](part-03-os-internals/ch07-apk-xray-solution) | 🛠️ Lab: finished |
+| 3.8 | [`part-03-os-internals/ch08-examples`](part-03-os-internals/ch08-examples) | UID, SELinux, permission checks through Binder and scoped storage, with tests for a device |
+| 3.8 | [`part-03-os-internals/ch08-doorman-start`](part-03-os-internals/ch08-doorman-start) | 🛠️ Lab: starter code |
+| 3.8 | [`part-03-os-internals/ch08-doorman-solution`](part-03-os-internals/ch08-doorman-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.

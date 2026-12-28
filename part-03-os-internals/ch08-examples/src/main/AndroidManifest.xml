@@ -1,0 +1,20 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Only apps with our own signature can get this one. -->
+    <permission android:name="com.androidaccelerator.p03.ch08.READ_DIARY" android:protectionLevel="signature" />
+
+    <uses-permission android:name="com.androidaccelerator.p03.ch08.READ_DIARY" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application android:label="Sandbox examples">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- A process with a UID of its own and without any permission. It plays the other app. -->
+        <service android:name=".StrangerService" android:exported="false" android:isolatedProcess="true" />
+    </application>
+</manifest>
