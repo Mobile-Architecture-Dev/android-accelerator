@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Its own process: if a broken photo kills the printer, the app survives. -->
+        <service android:name=".PrinterService" android:exported="false" android:process=":printer" />
+    </application>
+</manifest>

@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:name="com.androidaccelerator.p03.ch03.CountingApplication">
+        <service android:name="com.androidaccelerator.p03.ch03.ProbeService" android:exported="false" android:process=":probe" />
+        <service android:name="com.androidaccelerator.p03.ch03.LocalProbeService" android:exported="false" />
+        <service android:name="com.androidaccelerator.p03.ch03.LoopService" android:exported="false" android:process=":probe" />
+    </application>
+</manifest>

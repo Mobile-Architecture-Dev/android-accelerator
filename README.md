@@ -27,6 +27,8 @@ git switch -c my-labs              # keep your work on your own branch
 git diff --no-index part-03-os-internals/ch04-mini-looper-start/src part-03-os-internals/ch04-mini-looper-solution/src
 ```
 
+Tests in `src/androidTest` need a device or an emulator. Run them with `:connectedDebugAndroidTest` instead of `:test`.
+
 Some starter tests fail until you finish the lab. `./gradlew build` skips those, so run them by name as shown above.
 
 ## What's inside
@@ -83,6 +85,14 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 2.8 | [`part-02-coroutines/ch08-examples`](part-02-coroutines/ch08-examples) | RxJava 3 next to coroutines: threads, disposables, operators and bridges |
 | 2.8 | [`part-02-coroutines/ch08-strangler-start`](part-02-coroutines/ch08-strangler-start) | 🛠️ Lab: starter code |
 | 2.8 | [`part-02-coroutines/ch08-strangler-solution`](part-02-coroutines/ch08-strangler-solution) | 🛠️ Lab: finished |
+| 3.1 | [`part-03-os-internals/ch01-process-tree-start`](part-03-os-internals/ch01-process-tree-start) | 🛠️ Lab: starter code |
+| 3.1 | [`part-03-os-internals/ch01-process-tree-solution`](part-03-os-internals/ch01-process-tree-solution) | 🛠️ Lab: finished |
+| 3.2 | [`part-03-os-internals/ch02-examples`](part-03-os-internals/ch02-examples) | App that logs each step of its own launch, with tests for a device |
+| 3.2 | [`part-03-os-internals/ch02-cold-start-start`](part-03-os-internals/ch02-cold-start-start) | 🛠️ Lab: starter code (an app with a slow start) |
+| 3.2 | [`part-03-os-internals/ch02-cold-start-solution`](part-03-os-internals/ch02-cold-start-solution) | 🛠️ Lab: finished |
+| 3.3 | [`part-03-os-internals/ch03-examples`](part-03-os-internals/ch03-examples) | AIDL, Binder threads, limits, death and Parcelables, with tests for a device |
+| 3.3 | [`part-03-os-internals/ch03-big-parcel-start`](part-03-os-internals/ch03-big-parcel-start) | 🛠️ Lab: starter code |
+| 3.3 | [`part-03-os-internals/ch03-big-parcel-solution`](part-03-os-internals/ch03-big-parcel-solution) | 🛠️ Lab: finished |
 | 3.4 | [`part-03-os-internals/ch04-examples`](part-03-os-internals/ch04-examples) | Handler, `HandlerThread` and idle-handler examples |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-start`](part-03-os-internals/ch04-mini-looper-start) | 🛠️ Lab: starter code |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-solution`](part-03-os-internals/ch04-mini-looper-solution) | 🛠️ Lab: finished |

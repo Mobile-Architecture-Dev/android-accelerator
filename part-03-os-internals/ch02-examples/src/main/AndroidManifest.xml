@@ -1,0 +1,15 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:name=".LaunchApp" android:label="Launch order">
+        <provider android:name=".SecondProvider" android:authorities="${applicationId}.second" android:exported="false" />
+        <provider android:name=".FirstProvider" android:authorities="${applicationId}.first" android:exported="false"
+            android:initOrder="100" />
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <service android:name=".IsolatedService" android:exported="false" android:isolatedProcess="true" android:process=":alone" />
+        <service android:name=".OtherService" android:exported="false" android:process=":other" />
+    </application>
+</manifest>

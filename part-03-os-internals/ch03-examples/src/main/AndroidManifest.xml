@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <service android:name=".BakeryService" android:exported="false" android:process=":bakery" />
+        <service android:name=".buggy.CartService" android:exported="false" android:process=":cart" />
+        <service android:name=".fixed.CartService" android:exported="false" android:process=":cart" />
+        <activity android:name=".buggy.PhotoActivity" android:exported="false" android:process=":photo" />
+    </application>
+</manifest>
