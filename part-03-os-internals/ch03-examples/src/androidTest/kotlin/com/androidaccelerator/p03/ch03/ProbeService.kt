@@ -36,6 +36,7 @@ open class ProbeService : Service() {
             1 -> throw SecurityException("no entry")
             else -> throw ArithmeticException("not a parcelable exception")
         } }
+        override fun stockOf(cake: String): Int = if (cake == "plum") 7 else throw NoSuchElementException(cake)
         override fun note(number: Int, ms: Long) { Thread.sleep(ms); received += number }
         override fun notes() = synchronized(received) { received.toIntArray().also { received.clear() } }
         override fun counter() = ++Singleton.counter

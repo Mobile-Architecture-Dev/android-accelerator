@@ -88,6 +88,8 @@ class BinderClaimsTest {
         assertThrows(SecurityException::class.java) { probe.fail(1) }
         val other = runCatching { probe.fail(2) }.exceptionOrNull()
         say("ArithmeticException arrives as: $other")
+        assertNull(other)
+        assertEquals(7, probe.stockOf("plum")); assertEquals(0, probe.stockOf("dragon"))   // 0, and no exception!
         assertTrue(probe.pid() > 0); say("service still alive")
     }
 

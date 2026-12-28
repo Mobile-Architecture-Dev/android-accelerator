@@ -14,6 +14,7 @@ interface IProbe {
     byte[] make(int size);
     int sizeOf(in SharedMemory memory);
     void fail(int kind);
+    int stockOf(String cake);
     oneway void note(int number, long ms);
     int[] notes();
     int counter();
