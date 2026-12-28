@@ -40,6 +40,12 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 1.1 | [`part-01-kotlin-jvm/ch01-fragment-lazy`](part-01-kotlin-jvm/ch01-fragment-lazy) | The Fragment `lazy` trap from 1.1.6 |
 | 1.1 | [`part-01-kotlin-jvm/ch01-util-zoo-start`](part-01-kotlin-jvm/ch01-util-zoo-start) | 🛠️ Lab: starter code |
 | 1.1 | [`part-01-kotlin-jvm/ch01-util-zoo-solution`](part-01-kotlin-jvm/ch01-util-zoo-solution) | 🛠️ Lab: finished |
+| 1.2 | [`part-01-kotlin-jvm/ch02-examples`](part-01-kotlin-jvm/ch02-examples) | Generics, variance and erasure examples, one package per section |
+| 1.2 | [`part-01-kotlin-jvm/ch02-event-bus-start`](part-01-kotlin-jvm/ch02-event-bus-start) | 🛠️ Lab: starter code |
+| 1.2 | [`part-01-kotlin-jvm/ch02-event-bus-solution`](part-01-kotlin-jvm/ch02-event-bus-solution) | 🛠️ Lab: finished |
+| 1.3 | [`part-01-kotlin-jvm/ch03-examples`](part-01-kotlin-jvm/ch03-examples) | Lambda, inline, delegation and Java-interop examples, with tests that check the generated code |
+| 1.3 | [`part-01-kotlin-jvm/ch03-bytecode-start`](part-01-kotlin-jvm/ch03-bytecode-start) | 🛠️ Lab: starter code |
+| 1.3 | [`part-01-kotlin-jvm/ch03-bytecode-solution`](part-01-kotlin-jvm/ch03-bytecode-solution) | 🛠️ Lab: finished |
 | 3.4 | [`part-03-os-internals/ch04-examples`](part-03-os-internals/ch04-examples) | Handler, `HandlerThread` and idle-handler examples |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-start`](part-03-os-internals/ch04-mini-looper-start) | 🛠️ Lab: starter code |
 | 3.4 | [`part-03-os-internals/ch04-mini-looper-solution`](part-03-os-internals/ch04-mini-looper-solution) | 🛠️ Lab: finished |
