@@ -181,5 +181,17 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 6.11 | [`part-06-compose/ch11-examples`](part-06-compose/ch11-examples) | Tests for state, screens, semantics and the clock |
 | 6.11 | [`part-06-compose/ch11-cart-start`](part-06-compose/ch11-cart-start) | 🛠️ Lab: starter code |
 | 6.11 | [`part-06-compose/ch11-cart-solution`](part-06-compose/ch11-cart-solution) | 🛠️ Lab: finished |
+| 7.1 | [`part-07-navigation/ch01-examples`](part-07-navigation/ch01-examples) | Type-safe Navigation 2, Navigation 3, results, ViewModel scopes and modular entries, with tests |
+| 7.1 | [`part-07-navigation/ch01-tabs-start`](part-07-navigation/ch01-tabs-start) | 🛠️ Lab: starter code |
+| 7.1 | [`part-07-navigation/ch01-tabs-solution`](part-07-navigation/ch01-tabs-solution) | 🛠️ Lab: finished |
+| 7.2 | [`part-07-navigation/ch02-examples`](part-07-navigation/ch02-examples) | Who gets "back", a predictive back animation, and an old activity with its opt-out, with tests |
+| 7.2 | [`part-07-navigation/ch02-peek-start`](part-07-navigation/ch02-peek-start) | 🛠️ Lab: starter code |
+| 7.2 | [`part-07-navigation/ch02-peek-solution`](part-07-navigation/ch02-peek-solution) | 🛠️ Lab: finished |
+| 7.3 | [`part-07-navigation/ch03-examples`](part-07-navigation/ch03-examples) | App Links, Navigation 3 deep links, the install referrer and a doorman for intents, with tests |
+| 7.3 | [`part-07-navigation/ch03-link-start`](part-07-navigation/ch03-link-start) | 🛠️ Lab: starter code |
+| 7.3 | [`part-07-navigation/ch03-link-solution`](part-07-navigation/ch03-link-solution) | 🛠️ Lab: finished |
+| 7.4 | [`part-07-navigation/ch04-examples`](part-07-navigation/ch04-examples) | Panes, bar or rail, hinges, keys, and an activity with a locked orientation, with tests |
+| 7.4 | [`part-07-navigation/ch04-mail-start`](part-07-navigation/ch04-mail-start) | 🛠️ Lab: starter code |
+| 7.4 | [`part-07-navigation/ch04-mail-solution`](part-07-navigation/ch04-mail-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
