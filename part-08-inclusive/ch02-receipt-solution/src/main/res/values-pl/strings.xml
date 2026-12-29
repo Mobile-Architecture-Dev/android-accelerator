@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zagubione w tłumaczeniu</string>
+    <string name="title">Twoje zamówienie</string>
+    <plurals name="thanks">
+        <item quantity="one">%2$s, dziękujemy za kawę!</item>
+        <item quantity="few">%2$s, dziękujemy za %1$d kawy!</item>
+        <item quantity="many">%2$s, dziękujemy za %1$d kaw!</item>
+        <item quantity="other">%2$s, dziękujemy za %1$d kawy!</item>
+    </plurals>
+    <string name="total">Razem: %1$s</string>
+    <string name="ready">Gotowe: %1$s</string>
+    <string name="call">Zadzwoń do kawiarni: %1$s</string>
+</resources>

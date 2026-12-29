@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lost in Translation</string>
+    <string name="title">Your order</string>
+    <plurals name="thanks">
+        <item quantity="one">Thank you for your coffee, %2$s!</item>
+        <item quantity="other">Thank you for your %1$d coffees, %2$s!</item>
+    </plurals>
+    <!-- %1$s is a price with its currency, for example €7.00 -->
+    <string name="total">Total: %1$s</string>
+    <!-- %1$s is a date with a time, for example Dec 29, 2026, 3:05 PM -->
+    <string name="ready">Ready: %1$s</string>
+    <!-- %1$s is a phone number -->
+    <string name="call">Call the café: %1$s</string>
+</resources>

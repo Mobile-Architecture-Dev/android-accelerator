@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ضاع في الترجمة</string>
+    <string name="title">طلبك</string>
+    <plurals name="thanks">
+        <item quantity="zero">شكرا يا %2$s!</item>
+        <item quantity="one">شكرا على القهوة يا %2$s!</item>
+        <item quantity="two">شكرا على فنجاني القهوة يا %2$s!</item>
+        <item quantity="few">شكرا على %1$d فناجين قهوة يا %2$s!</item>
+        <item quantity="many">شكرا على %1$d فنجان قهوة يا %2$s!</item>
+        <item quantity="other">شكرا على %1$d فنجان قهوة يا %2$s!</item>
+    </plurals>
+    <string name="total">المجموع: %1$s</string>
+    <string name="ready">جاهز: %1$s</string>
+    <string name="call">اتصل بالمقهى: %1$s</string>
+</resources>

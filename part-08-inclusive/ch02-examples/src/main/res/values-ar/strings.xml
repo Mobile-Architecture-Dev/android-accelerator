@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">بطاقات بريدية</string>
+    <string name="greeting">مرحبا %1$s! سيصل طردك يوم %2$s.</string>
+    <plurals name="letters">
+        <item quantity="zero">لا رسائل</item>
+        <item quantity="one">رسالة واحدة</item>
+        <item quantity="two">رسالتان</item>
+        <item quantity="few">%1$d رسائل</item>
+        <item quantity="many">%1$d رسالة</item>
+        <item quantity="other">%1$d رسالة</item>
+    </plurals>
+    <string name="shared">{count, plural, zero {لا صور} one {صورة واحدة} two {صورتان} few {# صور} many {# صورة} other {# صورة}}</string>
+    <string name="next">التالي</string>
+    <string name="call">اتصل بـ %1$s</string>
+</resources>

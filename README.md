@@ -193,5 +193,14 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 7.4 | [`part-07-navigation/ch04-examples`](part-07-navigation/ch04-examples) | Panes, bar or rail, hinges, keys, and an activity with a locked orientation, with tests |
 | 7.4 | [`part-07-navigation/ch04-mail-start`](part-07-navigation/ch04-mail-start) | 🛠️ Lab: starter code |
 | 7.4 | [`part-07-navigation/ch04-mail-solution`](part-07-navigation/ch04-mail-solution) | 🛠️ Lab: finished |
+| 8.1 | [`part-08-inclusive/ch01-examples`](part-08-inclusive/ch01-examples) | Merged and rewritten semantics, custom actions, reading order, a painted view with a delegate, and the scanner, with tests (also on a device) |
+| 8.1 | [`part-08-inclusive/ch01-shop-start`](part-08-inclusive/ch01-shop-start) | 🛠️ Lab: starter code |
+| 8.1 | [`part-08-inclusive/ch01-shop-solution`](part-08-inclusive/ch01-shop-solution) | 🛠️ Lab: finished |
+| 8.2 | [`part-08-inclusive/ch02-examples`](part-08-inclusive/ch02-examples) | Plurals in three languages, ICU messages, prices, dates, right-to-left and the app language, with tests |
+| 8.2 | [`part-08-inclusive/ch02-receipt-start`](part-08-inclusive/ch02-receipt-start) | 🛠️ Lab: starter code |
+| 8.2 | [`part-08-inclusive/ch02-receipt-solution`](part-08-inclusive/ch02-receipt-solution) | 🛠️ Lab: finished |
+| 8.3 | [`part-08-inclusive/ch03-examples`](part-08-inclusive/ch03-examples) | What a phone and its network can do, and what follows from that, with tests |
+| 8.3 | [`part-08-inclusive/ch03-feed-start`](part-08-inclusive/ch03-feed-start) | 🛠️ Lab: starter code |
+| 8.3 | [`part-08-inclusive/ch03-feed-solution`](part-08-inclusive/ch03-feed-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.

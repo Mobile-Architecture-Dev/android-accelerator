@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pocztówki</string>
+    <string name="greeting">Cześć, %1$s! Twoja paczka będzie %2$s.</string>
+    <plurals name="letters">
+        <item quantity="one">%1$d list</item>
+        <item quantity="few">%1$d listy</item>
+        <item quantity="many">%1$d listów</item>
+        <item quantity="other">%1$d listu</item>
+    </plurals>
+    <string name="shared">{count, plural, one {Udostępniono zdjęcie.} few {Udostępniono # zdjęcia.} many {Udostępniono # zdjęć.} other {Udostępniono # zdjęcia.}}</string>
+    <string name="next">Dalej</string>
+    <string name="call">Zadzwoń: %1$s</string>
+</resources>

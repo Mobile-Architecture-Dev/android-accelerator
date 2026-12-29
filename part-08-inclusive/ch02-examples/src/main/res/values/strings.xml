@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Postcards</string>
+    <string name="greeting">Hello, %1$s! Your parcel comes on %2$s.</string>
+    <plurals name="letters">
+        <item quantity="one">%1$d letter</item>
+        <item quantity="other">%1$d letters</item>
+    </plurals>
+    <string name="shared">{who, select, female {She shared {count, plural, one {a photo} other {# photos}}.} male {He shared {count, plural, one {a photo} other {# photos}}.} other {They shared {count, plural, one {a photo} other {# photos}}.}}</string>
+    <string name="next">Next</string>
+    <string name="call">Call %1$s</string>
+</resources>
