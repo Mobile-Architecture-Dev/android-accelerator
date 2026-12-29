@@ -1,0 +1,7 @@
+<resources>
+    <string name="hello">Hallo %1$s</string>
+    <plurals name="new_mails">
+        <item quantity="one">%d neue Mail</item>
+        <item quantity="other">%d neue Mails</item>
+    </plurals>
+</resources>

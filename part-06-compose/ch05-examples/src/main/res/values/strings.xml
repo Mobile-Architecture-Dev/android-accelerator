@@ -1,0 +1,8 @@
+<resources>
+    <string name="hello">Hello %1$s</string>
+    <plurals name="new_mails">
+        <item quantity="one">%d new mail</item>
+        <item quantity="other">%d new mails</item>
+    </plurals>
+    <dimen name="page_margin">16dp</dimen>
+</resources>

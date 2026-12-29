@@ -10,7 +10,7 @@ cd android-accelerator
 ./gradlew build
 ```
 
-You need JDK 17 or newer and the Android SDK. Android Studio brings both. If the build asks for a missing SDK platform, install it in the SDK Manager. `main` always builds, and it contains the starter code and the finished version of every lab.
+You need JDK 17 or newer and the Android SDK. Android Studio brings both. If the build asks for a missing SDK platform, install it in the SDK Manager. The whole build needs up to 6 GB of memory. If your computer has less, build only the module you're working on. `main` always builds, and it contains the starter code and the finished version of every lab.
 
 ## Do a lab
 
@@ -148,5 +148,38 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 5.6 | [`part-05-views/ch06-examples`](part-05-views/ch06-examples) | Windows, insets, the keyboard step by step, and an opt-out without effect, with tests for a device |
 | 5.6 | [`part-05-views/ch06-chat-start`](part-05-views/ch06-chat-start) | 🛠️ Lab: starter code |
 | 5.6 | [`part-05-views/ch06-chat-solution`](part-05-views/ch06-chat-solution) | 🛠️ Lab: finished |
+| 6.1 | [`part-06-compose/ch01-examples`](part-06-compose/ch01-examples) | An inbox, boxes with counted pixels, previews for ten situations, with tests |
+| 6.1 | [`part-06-compose/ch01-profile-start`](part-06-compose/ch01-profile-start) | 🛠️ Lab: starter code |
+| 6.1 | [`part-06-compose/ch01-profile-solution`](part-06-compose/ch01-profile-solution) | 🛠️ Lab: finished |
+| 6.2 | [`part-06-compose/ch02-examples`](part-06-compose/ch02-examples) | Four counters that remember differently, state holders, derived state and counted recompositions, with tests |
+| 6.2 | [`part-06-compose/ch02-pizza-start`](part-06-compose/ch02-pizza-start) | 🛠️ Lab: starter code |
+| 6.2 | [`part-06-compose/ch02-pizza-solution`](part-06-compose/ch02-pizza-solution) | 🛠️ Lab: finished |
+| 6.3 | [`part-06-compose/ch03-examples`](part-06-compose/ch03-examples) | Stale and fresh timers, the order of all effects, a message with a receipt, with tests |
+| 6.3 | [`part-06-compose/ch03-quiz-start`](part-06-compose/ch03-quiz-start) | 🛠️ Lab: starter code |
+| 6.3 | [`part-06-compose/ch03-quiz-solution`](part-06-compose/ch03-quiz-solution) | 🛠️ Lab: finished |
+| 6.4 | [`part-06-compose/ch04-examples`](part-06-compose/ch04-examples) | Keys, sticky headers, a grid, and Paging with a retry, with tests |
+| 6.4 | [`part-06-compose/ch04-feed-start`](part-06-compose/ch04-feed-start) | 🛠️ Lab: starter code |
+| 6.4 | [`part-06-compose/ch04-feed-solution`](part-06-compose/ch04-feed-solution) | 🛠️ Lab: finished |
+| 6.5 | [`part-06-compose/ch05-examples`](part-06-compose/ch05-examples) | Resources in two languages, a theme with own tokens, a chip with slots, with tests |
+| 6.5 | [`part-06-compose/ch05-tokens-start`](part-06-compose/ch05-tokens-start) | 🛠️ Lab: starter code |
+| 6.5 | [`part-06-compose/ch05-tokens-solution`](part-06-compose/ch05-tokens-solution) | 🛠️ Lab: finished |
+| 6.6 | [`part-06-compose/ch06-examples`](part-06-compose/ch06-examples) | A custom layout, drawing, animations, a swipe-to-reveal card, nested scrolling, and a `Modifier.Node`, with tests |
+| 6.6 | [`part-06-compose/ch06-deck-start`](part-06-compose/ch06-deck-start) | 🛠️ Lab: starter code |
+| 6.6 | [`part-06-compose/ch06-deck-solution`](part-06-compose/ch06-deck-solution) | 🛠️ Lab: finished |
+| 6.7 | [`part-06-compose/ch07-examples`](part-06-compose/ch07-examples) | What the compiler makes of a composable, the three phases, a gap buffer, and a composition without any UI, with tests |
+| 6.7 | [`part-06-compose/ch07-xray-start`](part-06-compose/ch07-xray-start) | 🛠️ Lab: starter code |
+| 6.7 | [`part-06-compose/ch07-xray-solution`](part-06-compose/ch07-xray-solution) | 🛠️ Lab: finished |
+| 6.8 | [`part-06-compose/ch08-examples`](part-06-compose/ch08-examples) | Snapshots, conflicts, three phases while scrolling, and state from two threads, with tests |
+| 6.8 | [`part-06-compose/ch08-radar-start`](part-06-compose/ch08-radar-start) | 🛠️ Lab: starter code |
+| 6.8 | [`part-06-compose/ch08-radar-solution`](part-06-compose/ch08-radar-solution) | 🛠️ Lab: finished |
+| 6.9 | [`part-06-compose/ch09-examples`](part-06-compose/ch09-examples) | What is skipped and what is not, compiler reports, and a stability configuration, with tests |
+| 6.9 | [`part-06-compose/ch09-ticker-start`](part-06-compose/ch09-ticker-start) | 🛠️ Lab: starter code |
+| 6.9 | [`part-06-compose/ch09-ticker-solution`](part-06-compose/ch09-ticker-solution) | 🛠️ Lab: finished |
+| 6.10 | [`part-06-compose/ch10-examples`](part-06-compose/ch10-examples) | Compose in views, views in Compose, reused views, and four times of disposal, with tests |
+| 6.10 | [`part-06-compose/ch10-bridge-start`](part-06-compose/ch10-bridge-start) | 🛠️ Lab: starter code |
+| 6.10 | [`part-06-compose/ch10-bridge-solution`](part-06-compose/ch10-bridge-solution) | 🛠️ Lab: finished |
+| 6.11 | [`part-06-compose/ch11-examples`](part-06-compose/ch11-examples) | Tests for state, screens, semantics and the clock |
+| 6.11 | [`part-06-compose/ch11-cart-start`](part-06-compose/ch11-cart-start) | 🛠️ Lab: starter code |
+| 6.11 | [`part-06-compose/ch11-cart-solution`](part-06-compose/ch11-cart-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
