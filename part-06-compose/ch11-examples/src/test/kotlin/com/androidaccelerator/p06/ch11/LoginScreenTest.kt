@@ -66,10 +66,7 @@ class LoginScreenTest {
         rule.onNodeWithText("PIN").performTextInput("1234")
         rule.onNodeWithText("Log in").assertIsEnabled().performClick()
 
-        rule.mainClock.autoAdvance = false                          // a spinner never becomes idle
-        rule.mainClock.advanceTimeByFrame()
         rule.onNodeWithContentDescription("Checking").assertIsDisplayed()
-        rule.mainClock.autoAdvance = true
         answer.complete(true)
         rule.onNodeWithText("Welcome").assertIsDisplayed()
         rule.onNodeWithContentDescription("Checking").assertDoesNotExist()
