@@ -1,0 +1,4 @@
+<resources>
+    <string name="pay">Pay</string>
+    <string name="bill">Bill %1$d</string>
+</resources>

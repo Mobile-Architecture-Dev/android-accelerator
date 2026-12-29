@@ -1,0 +1,3 @@
+<resources>
+    <string name="order">%1$s: %2$d min</string>
+</resources>

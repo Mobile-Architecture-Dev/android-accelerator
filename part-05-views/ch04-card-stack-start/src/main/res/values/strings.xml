@@ -1,0 +1,4 @@
+<resources>
+    <string name="card">Card %1$d</string>
+    <item name="cards" type="id" />
+</resources>

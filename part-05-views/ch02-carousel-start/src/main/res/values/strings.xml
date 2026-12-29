@@ -1,0 +1,4 @@
+<resources>
+    <string name="card">Card %1$d</string>
+    <string name="row">Row %1$d</string>
+</resources>

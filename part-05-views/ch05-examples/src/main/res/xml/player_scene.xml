@@ -1,0 +1,31 @@
+<MotionScene xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <Transition
+        app:constraintSetStart="@id/small"
+        app:constraintSetEnd="@id/large"
+        app:duration="300">
+        <OnSwipe
+            app:touchAnchorId="@id/cover"
+            app:touchAnchorSide="top"
+            app:dragDirection="dragUp" />
+    </Transition>
+
+    <ConstraintSet android:id="@+id/small">
+        <Constraint
+            android:id="@id/cover"
+            android:layout_width="100px"
+            android:layout_height="100px"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+    </ConstraintSet>
+
+    <ConstraintSet android:id="@+id/large">
+        <Constraint
+            android:id="@id/cover"
+            android:layout_width="500px"
+            android:layout_height="500px"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+    </ConstraintSet>
+</MotionScene>

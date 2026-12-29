@@ -130,5 +130,23 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 4.7 | [`part-04-components/ch07-examples`](part-04-components/ch07-examples) | Merge rules, two refusals, the local network, exact alarms and the photo picker, with tests for a device |
 | 4.7 | [`part-04-components/ch07-door-policy-start`](part-04-components/ch07-door-policy-start) | 🛠️ Lab: starter code |
 | 4.7 | [`part-04-components/ch07-door-policy-solution`](part-04-components/ch07-door-policy-solution) | 🛠️ Lab: finished |
+| 5.1 | [`part-05-views/ch01-examples`](part-05-views/ch01-examples) | Measure specs, counted layouts and draws, nested weights, a custom view and a custom `ViewGroup`, with tests for a device |
+| 5.1 | [`part-05-views/ch01-tags-start`](part-05-views/ch01-tags-start) | 🛠️ Lab: starter code |
+| 5.1 | [`part-05-views/ch01-tags-solution`](part-05-views/ch01-tags-solution) | 🛠️ Lab: finished |
+| 5.2 | [`part-05-views/ch02-examples`](part-05-views/ch02-examples) | The way of a touch event, logged: intercept, cancel, gesture detectors and nested scrolling, with tests for a device |
+| 5.2 | [`part-05-views/ch02-carousel-start`](part-05-views/ch02-carousel-start) | 🛠️ Lab: starter code |
+| 5.2 | [`part-05-views/ch02-carousel-solution`](part-05-views/ch02-carousel-solution) | 🛠️ Lab: finished |
+| 5.3 | [`part-05-views/ch03-examples`](part-05-views/ch03-examples) | The order inside a frame, the sync barrier, and three kinds of slow frames, with tests for a device |
+| 5.3 | [`part-05-views/ch03-detective-start`](part-05-views/ch03-detective-start) | 🛠️ Lab: starter code |
+| 5.3 | [`part-05-views/ch03-detective-solution`](part-05-views/ch03-detective-solution) | 🛠️ Lab: finished |
+| 5.4 | [`part-05-views/ch04-examples`](part-05-views/ch04-examples) | Counted creates and binds: cache, pool, `DiffUtil`, payloads and prefetching, with tests for a device |
+| 5.4 | [`part-05-views/ch04-card-stack-start`](part-05-views/ch04-card-stack-start) | 🛠️ Lab: starter code |
+| 5.4 | [`part-05-views/ch04-card-stack-solution`](part-05-views/ch04-card-stack-solution) | 🛠️ Lab: finished |
+| 5.5 | [`part-05-views/ch05-examples`](part-05-views/ch05-examples) | Animators, transitions, a flying photo, `MotionLayout`, and a chart with `Path` and `Matrix`, with tests for a device |
+| 5.5 | [`part-05-views/ch05-reveal-start`](part-05-views/ch05-reveal-start) | 🛠️ Lab: starter code |
+| 5.5 | [`part-05-views/ch05-reveal-solution`](part-05-views/ch05-reveal-solution) | 🛠️ Lab: finished |
+| 5.6 | [`part-05-views/ch06-examples`](part-05-views/ch06-examples) | Windows, insets, the keyboard step by step, and an opt-out without effect, with tests for a device |
+| 5.6 | [`part-05-views/ch06-chat-start`](part-05-views/ch06-chat-start) | 🛠️ Lab: starter code |
+| 5.6 | [`part-05-views/ch06-chat-solution`](part-05-views/ch06-chat-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
