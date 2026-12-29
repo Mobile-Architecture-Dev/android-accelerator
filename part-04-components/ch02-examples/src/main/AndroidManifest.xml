@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:label="Two Ways to Lose">
+        <activity android:name=".SurvivalScreen" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- Handles a new size itself. But not a new language, and not dark mode. -->
+        <activity android:name=".ComposePlayerScreen" android:exported="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout" />
+        <!-- Says that it handles dark mode. It doesn't. -->
+        <activity android:name=".buggy.GreetingScreen" android:exported="true" android:configChanges="uiMode" />
+        <activity android:name=".TooMuchLuggageScreen" android:exported="true" />
+    </application>
+</manifest>

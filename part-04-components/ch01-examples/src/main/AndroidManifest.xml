@@ -1,0 +1,20 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application android:label="Seven Callbacks">
+        <activity android:name=".ScreenA" android:exported="true" android:launchMode="singleTop" android:supportsPictureInPicture="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|density">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ScreenB" />
+        <activity android:name=".GlassScreen" android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <activity android:name=".OrderScreen" />
+        <activity android:name=".BouncerScreen" />
+        <activity android:name=".buggy.PlayerScreen" />
+        <activity android:name=".fixed.PlayerScreen" />
+    </application>
+</manifest>

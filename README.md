@@ -108,5 +108,17 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 3.8 | [`part-03-os-internals/ch08-examples`](part-03-os-internals/ch08-examples) | UID, SELinux, permission checks through Binder and scoped storage, with tests for a device |
 | 3.8 | [`part-03-os-internals/ch08-doorman-start`](part-03-os-internals/ch08-doorman-start) | 🛠️ Lab: starter code |
 | 3.8 | [`part-03-os-internals/ch08-doorman-solution`](part-03-os-internals/ch08-doorman-solution) | 🛠️ Lab: finished |
+| 4.1 | [`part-04-components/ch01-examples`](part-04-components/ch01-examples) | Activities that log each callback: another screen, dialogs, rotation, picture-in-picture, with tests for a device |
+| 4.1 | [`part-04-components/ch01-mini-lifecycle-start`](part-04-components/ch01-mini-lifecycle-start) | 🛠️ Lab: starter code |
+| 4.1 | [`part-04-components/ch01-mini-lifecycle-solution`](part-04-components/ch01-mini-lifecycle-solution) | 🛠️ Lab: finished |
+| 4.2 | [`part-04-components/ch02-examples`](part-04-components/ch02-examples) | The survival matrix: marks in six places, and `kill.sh`, which shows what is left after each change |
+| 4.2 | [`part-04-components/ch02-three-steps-start`](part-04-components/ch02-three-steps-start) | 🛠️ Lab: starter code |
+| 4.2 | [`part-04-components/ch02-three-steps-solution`](part-04-components/ch02-three-steps-solution) | 🛠️ Lab: finished |
+| 4.3 | [`part-04-components/ch03-examples`](part-04-components/ch03-examples) | Launch modes, intent flags, `PendingIntent` and package visibility, with tests for a device |
+| 4.3 | [`part-04-components/ch03-duplicate-start`](part-04-components/ch03-duplicate-start) | 🛠️ Lab: starter code |
+| 4.3 | [`part-04-components/ch03-duplicate-solution`](part-04-components/ch03-duplicate-solution) | 🛠️ Lab: finished |
+| 4.4 | [`part-04-components/ch04-examples`](part-04-components/ch04-examples) | Two lifecycles, duplicate observers, the binding leak, commits after the saved state, with tests |
+| 4.4 | [`part-04-components/ch04-notes-start`](part-04-components/ch04-notes-start) | 🛠️ Lab: starter code |
+| 4.4 | [`part-04-components/ch04-notes-solution`](part-04-components/ch04-notes-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.

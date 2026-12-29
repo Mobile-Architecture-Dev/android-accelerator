@@ -1,0 +1,38 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Which other apps do we want to see? Without this, most of them are invisible to us. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.SEND" />
+            <data android:mimeType="text/plain" />
+        </intent>
+    </queries>
+
+    <application android:label="House of Tasks">
+        <activity android:name=".HomeScreen" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ArticleScreen" android:parentActivityName=".HomeScreen" />
+        <activity android:name=".TopScreen" android:launchMode="singleTop" />
+        <activity android:name=".TaskScreen" android:launchMode="singleTask" />
+        <activity android:name=".OwnTaskScreen" android:launchMode="singleTask" android:taskAffinity="com.androidaccelerator.p04.ch03.player" />
+        <activity android:name=".InstanceScreen" android:launchMode="singleInstance" />
+        <activity android:name=".PerTaskScreen" android:launchMode="singleInstancePerTask" />
+        <activity android:name=".GuestScreen" android:taskAffinity="com.androidaccelerator.p04.ch03.guest" />
+
+        <!-- Two filters that look the same. The second one forgot the DEFAULT category. -->
+        <activity android:name=".ReachableScreen" android:exported="true">
+            <intent-filter>
+                <action android:name="com.androidaccelerator.REACHABLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ForgottenScreen" android:exported="true">
+            <intent-filter>
+                <action android:name="com.androidaccelerator.FORGOTTEN" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
