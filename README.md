@@ -202,5 +202,32 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 8.3 | [`part-08-inclusive/ch03-examples`](part-08-inclusive/ch03-examples) | What a phone and its network can do, and what follows from that, with tests |
 | 8.3 | [`part-08-inclusive/ch03-feed-start`](part-08-inclusive/ch03-feed-start) | 🛠️ Lab: starter code |
 | 8.3 | [`part-08-inclusive/ch03-feed-solution`](part-08-inclusive/ch03-feed-solution) | 🛠️ Lab: finished |
+| 9.1 | [`part-09-architecture/ch01-examples`](part-09-architecture/ch01-examples) | One source of truth against two, the direction of dependencies, and a use case that does nothing |
+| 9.1 | [`part-09-architecture/ch01-diet-start`](part-09-architecture/ch01-diet-start) | 🛠️ Lab: starter code |
+| 9.1 | [`part-09-architecture/ch01-diet-solution`](part-09-architecture/ch01-diet-solution) | 🛠️ Lab: finished |
+| 9.2 | [`part-09-architecture/ch02-examples`](part-09-architecture/ch02-examples) | Where a ViewModel is during a rotation, what reaches the Bundle, sticky LiveData, and owners in Compose |
+| 9.2 | [`part-09-architecture/ch02-keeper-start`](part-09-architecture/ch02-keeper-start) | 🛠️ Lab: starter code |
+| 9.2 | [`part-09-architecture/ch02-keeper-solution`](part-09-architecture/ch02-keeper-solution) | 🛠️ Lab: finished |
+| 9.3 | [`part-09-architecture/ch03-examples`](part-09-architecture/ch03-examples) | The same screen as MVP, MVVM, MVI, and with Molecule |
+| 9.3 | [`part-09-architecture/ch03-vending-start`](part-09-architecture/ch03-vending-start) | 🛠️ Lab: starter code |
+| 9.3 | [`part-09-architecture/ch03-vending-solution`](part-09-architecture/ch03-vending-solution) | 🛠️ Lab: finished |
+| 9.4 | [`part-09-architecture/ch04-examples`](part-09-architecture/ch04-examples) | Mappers, errors as values, and what runCatching does to a cancellation |
+| 9.4 | [`part-09-architecture/ch04-god-start`](part-09-architecture/ch04-god-start) | 🛠️ Lab: starter code |
+| 9.4 | [`part-09-architecture/ch04-god-solution`](part-09-architecture/ch04-god-solution) | 🛠️ Lab: finished |
+| 9.5 | [`part-09-architecture/ch05-examples`](part-09-architecture/ch05-examples) | Patterns in small, and the real ones in OkHttp and Retrofit |
+| 9.5 | [`part-09-architecture/ch05-courier-start`](part-09-architecture/ch05-courier-start) | 🛠️ Lab: starter code |
+| 9.5 | [`part-09-architecture/ch05-courier-solution`](part-09-architecture/ch05-courier-solution) | 🛠️ Lab: finished |
+| 9.6 | [`part-09-architecture/ch06-dagger`](part-09-architecture/ch06-dagger) | DI by hand and with Dagger: scopes, qualifiers, multibindings, assisted injection |
+| 9.6 | [`part-09-architecture/ch06-hilt`](part-09-architecture/ch06-hilt) | Hilt: scopes, entry points, and replaced modules in tests |
+| 9.6 | [`part-09-architecture/ch06-koin`](part-09-architecture/ch06-koin) | Koin, and when it notices that something is missing |
+| 9.6 | [`part-09-architecture/ch06-metro`](part-09-architecture/ch06-metro) | A Metro graph |
+| 9.6 | [`part-09-architecture/ch06-diy-start`](part-09-architecture/ch06-diy-start) | 🛠️ Lab: starter code |
+| 9.6 | [`part-09-architecture/ch06-diy-solution`](part-09-architecture/ch06-diy-solution) | 🛠️ Lab: finished |
+| 9.7 | [`part-09-architecture/ch07-shop-app`](part-09-architecture/ch07-shop-app) | Four modules with an api/impl split, and tests that guard the borders |
+| 9.7 | [`part-09-architecture/ch07-graph-start`](part-09-architecture/ch07-graph-start) | 🛠️ Lab: starter code |
+| 9.7 | [`part-09-architecture/ch07-graph-solution`](part-09-architecture/ch07-graph-solution) | 🛠️ Lab: finished |
+| 9.8 | [`part-09-architecture/ch08-examples`](part-09-architecture/ch08-examples) | Server-driven blocks, mini apps, and a ratchet for old code |
+| 9.8 | [`part-09-architecture/ch08-sdui-start`](part-09-architecture/ch08-sdui-start) | 🛠️ Lab: starter code |
+| 9.8 | [`part-09-architecture/ch08-sdui-solution`](part-09-architecture/ch08-sdui-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
