@@ -1,0 +1,24 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:label="Night Shift">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <receiver android:name=".OrderReceiver" android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/shared_paths" />
+        </provider>
+
+        <!-- TODO Part C: three providers that provide nothing. Two are needed at the start, the map isn't. -->
+        <provider android:name=".CrashInitProvider" android:authorities="${applicationId}.crash" android:exported="false" android:initOrder="1" />
+        <provider android:name=".AnalyticsInitProvider" android:authorities="${applicationId}.analytics" android:exported="false" android:initOrder="2" />
+        <provider android:name=".MapInitProvider" android:authorities="${applicationId}.map" android:exported="false" />
+    </application>
+</manifest>

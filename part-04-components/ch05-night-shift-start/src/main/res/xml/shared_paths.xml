@@ -1,0 +1,4 @@
+<paths>
+    <!-- TODO Part B: "." is the whole folder, with everything in it. -->
+    <files-path name="all" path="." />
+</paths>

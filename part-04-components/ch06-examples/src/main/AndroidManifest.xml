@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:name=".ContextApp" android:label="Who Am I" android:theme="@style/AppTheme">
+        <activity android:name=".PinkActivity" android:exported="true" android:theme="@style/PinkTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".OtherActivity" />
+        <service android:name=".QuietService" />
+    </application>
+</manifest>

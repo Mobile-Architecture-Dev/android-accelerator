@@ -120,5 +120,15 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 4.4 | [`part-04-components/ch04-examples`](part-04-components/ch04-examples) | Two lifecycles, duplicate observers, the binding leak, commits after the saved state, with tests |
 | 4.4 | [`part-04-components/ch04-notes-start`](part-04-components/ch04-notes-start) | 🛠️ Lab: starter code |
 | 4.4 | [`part-04-components/ch04-notes-solution`](part-04-components/ch04-notes-solution) | 🛠️ Lab: finished |
+| 4.5 | [`part-04-components/ch05-examples`](part-04-components/ch05-examples) | Started, bound and foreground services, receivers, providers and App Startup, with tests for a device, and `probe.sh`, which measures restarts, limits and timeouts |
+| 4.5 | [`part-04-components/ch05-night-shift-start`](part-04-components/ch05-night-shift-start) | 🛠️ Lab: starter code |
+| 4.5 | [`part-04-components/ch05-night-shift-solution`](part-04-components/ch05-night-shift-solution) | 🛠️ Lab: finished |
+| 4.6 | [`part-04-components/ch06-examples`](part-04-components/ch06-examples) | Which context can do what: themes, dialogs, languages, windows, with tests for a device |
+| 4.6 | [`part-04-components/ch06-who-am-i-start`](part-04-components/ch06-who-am-i-start) | 🛠️ Lab: starter code |
+| 4.6 | [`part-04-components/ch06-who-am-i-solution`](part-04-components/ch06-who-am-i-solution) | 🛠️ Lab: finished |
+| 4.7 | [`part-04-components/ch07-nosy-sdk`](part-04-components/ch07-nosy-sdk) | A library with a greedy manifest. The examples and the lab use it |
+| 4.7 | [`part-04-components/ch07-examples`](part-04-components/ch07-examples) | Merge rules, two refusals, the local network, exact alarms and the photo picker, with tests for a device |
+| 4.7 | [`part-04-components/ch07-door-policy-start`](part-04-components/ch07-door-policy-start) | 🛠️ Lab: starter code |
+| 4.7 | [`part-04-components/ch07-door-policy-solution`](part-04-components/ch07-door-policy-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.

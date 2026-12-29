@@ -1,0 +1,50 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <!-- FOREGROUND_SERVICE_MEDIA_PLAYBACK is missing on purpose. -->
+
+    <application android:name=".DiaryApp" android:label="Backstage">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service android:name=".StartedService" />
+        <service android:name=".StickyService" />
+        <service android:name=".RedeliverService" />
+        <service android:name=".NotStickyService" />
+        <service android:name=".PlayerService" />
+        <service android:name=".UploadService" android:foregroundServiceType="dataSync" />
+        <service android:name=".StubbornUploadService" android:foregroundServiceType="dataSync" />
+        <service android:name=".NoTypeService" />
+        <service android:name=".NoPermissionService" android:foregroundServiceType="mediaPlayback" />
+        <service android:name=".ForgetfulService" android:foregroundServiceType="dataSync" />
+
+        <receiver android:name=".PriceReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="com.androidaccelerator.p04.ch05.PRICE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".SlowReceiver" android:exported="false" />
+        <receiver android:name=".AsyncReceiver" android:exported="false" />
+        <!-- Only adb can send to this one: the shell has the permission DUMP, other apps don't. -->
+        <receiver android:name=".Remote" android:exported="true" android:permission="android.permission.DUMP" />
+
+        <provider android:name=".NotesProvider" android:authorities="${applicationId}.notes" android:exported="false" />
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/shared_paths" />
+        </provider>
+
+        <!-- The trick of the libraries: a provider that provides nothing. -->
+        <provider android:name=".SneakyInitProvider" android:authorities="${applicationId}.sneaky" android:exported="false" android:initOrder="1" />
+        <provider android:name="androidx.startup.InitializationProvider" android:authorities="${applicationId}.androidx-startup" android:exported="false">
+            <meta-data android:name="com.androidaccelerator.p04.ch05.TrackerInitializer" android:value="androidx.startup" />
+        </provider>
+    </application>
+</manifest>

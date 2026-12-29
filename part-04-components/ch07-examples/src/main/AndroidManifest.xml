@@ -1,0 +1,40 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+
+    <!-- The library wants this. We don't. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" tools:node="remove" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" tools:replace="android:required" />
+
+    <application
+        android:allowBackup="false"
+        android:label="Door Policy"
+        tools:replace="android:allowBackup">
+
+        <activity android:name=".AskActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Keep the activity of the library, but close the door. -->
+        <activity
+            android:name="com.androidaccelerator.p04.ch07.nosy.SurveyActivity"
+            android:exported="false"
+            tools:replace="android:exported" />
+
+        <provider
+            android:name="com.androidaccelerator.p04.ch07.nosy.NosyInitProvider"
+            android:authorities="${applicationId}.nosy-init"
+            tools:node="remove" />
+    </application>
+</manifest>

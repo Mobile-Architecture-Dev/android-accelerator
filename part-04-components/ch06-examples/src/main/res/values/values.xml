@@ -1,0 +1,8 @@
+<resources>
+    <attr name="mood" format="string" />
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar"><item name="mood">grey</item></style>
+    <style name="PinkTheme" parent="AppTheme"><item name="mood">pink</item></style>
+    <style name="LoudOverlay"><item name="mood">loud</item></style>
+    <string name="hello">Hello</string>
+    <string name="time_of_day">day</string>
+</resources>
