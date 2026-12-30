@@ -279,5 +279,21 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 11.5 | [`part-11-background/ch05-treasurer-start`](part-11-background/ch05-treasurer-start) | 🛠️ Lab: starter code |
 | 11.5 | [`part-11-background/ch05-treasurer-solution`](part-11-background/ch05-treasurer-solution) | 🛠️ Lab: finished |
 | 11.1–11.5 | [`part-11-background/playground`](part-11-background/playground) | An app to try all of Part 11 on a phone: crash, force stop, restart, Doze |
+| 12.1 | [`part-12-device/ch01-examples`](part-12-device/ch01-examples) | Location as a Flow, three requests, geofences, a moving marker, small batches, the location button |
+| 12.1 | [`part-12-device/ch01-courier-start`](part-12-device/ch01-courier-start) | 🛠️ Lab: starter code |
+| 12.1 | [`part-12-device/ch01-courier-solution`](part-12-device/ch01-courier-solution) | 🛠️ Lab: finished |
+| 12.2 | [`part-12-device/ch02-examples`](part-12-device/ch02-examples) | The state of the network as a Flow, finding a printer with the system picker |
+| 12.2 | [`part-12-device/ch02-frog-start`](part-12-device/ch02-frog-start) | 🛠️ Lab: starter code |
+| 12.2 | [`part-12-device/ch02-frog-solution`](part-12-device/ch02-frog-solution) | 🛠️ Lab: finished |
+| 12.3 | [`part-12-device/ch03-examples`](part-12-device/ch03-examples) | Background playback, caches, downloads, preloading for a feed, how a player chooses the quality |
+| 12.3 | [`part-12-device/ch03-cinema-start`](part-12-device/ch03-cinema-start) | 🛠️ Lab: starter code |
+| 12.3 | [`part-12-device/ch03-cinema-solution`](part-12-device/ch03-cinema-solution) | 🛠️ Lab: finished |
+| 12.4 | [`part-12-device/ch04-examples`](part-12-device/ch04-examples) | CameraX with Compose: preview, photo, video, reading QR codes |
+| 12.4 | [`part-12-device/ch04-gate-start`](part-12-device/ch04-gate-start) | 🛠️ Lab: starter code |
+| 12.4 | [`part-12-device/ch04-gate-solution`](part-12-device/ch04-gate-solution) | 🛠️ Lab: finished |
+| 12.5 | [`part-12-device/ch05-examples`](part-12-device/ch05-examples) | A heart rate belt, a card over NFC, motion, steps from Health Connect, Google Pay check |
+| 12.5 | [`part-12-device/ch05-nurse-start`](part-12-device/ch05-nurse-start) | 🛠️ Lab: starter code |
+| 12.5 | [`part-12-device/ch05-nurse-solution`](part-12-device/ch05-nurse-solution) | 🛠️ Lab: finished |
+| 12.1–12.5 | [`part-12-device/playground`](part-12-device/playground) | An app to try Part 12 on a phone: location, network, film, camera, sensors |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
