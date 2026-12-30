@@ -229,5 +229,38 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 9.8 | [`part-09-architecture/ch08-examples`](part-09-architecture/ch08-examples) | Server-driven blocks, mini apps, and a ratchet for old code |
 | 9.8 | [`part-09-architecture/ch08-sdui-start`](part-09-architecture/ch08-sdui-start) | 🛠️ Lab: starter code |
 | 9.8 | [`part-09-architecture/ch08-sdui-solution`](part-09-architecture/ch08-sdui-solution) | 🛠️ Lab: finished |
+| 10.1 | [`part-10-data/ch01-examples`](part-10-data/ch01-examples) | HTTP caching, HTTP/1.1 vs HTTP/2, paging, JSON vs protobuf, all against a real local server |
+| 10.1 | [`part-10-data/ch01-frugal-start`](part-10-data/ch01-frugal-start) | 🛠️ Lab: starter code |
+| 10.1 | [`part-10-data/ch01-frugal-solution`](part-10-data/ch01-frugal-solution) | 🛠️ Lab: finished |
+| 10.2 | [`part-10-data/ch02-examples`](part-10-data/ch02-examples) | What OkHttp, Retrofit and Ktor really do: queues, connections, redirects, retries |
+| 10.2 | [`part-10-data/ch02-switchboard-start`](part-10-data/ch02-switchboard-start) | 🛠️ Lab: starter code |
+| 10.2 | [`part-10-data/ch02-switchboard-solution`](part-10-data/ch02-switchboard-solution) | 🛠️ Lab: finished |
+| 10.3 | [`part-10-data/ch03-examples`](part-10-data/ch03-examples) | Gson, Moshi, kotlinx.serialization and protobuf with the same nasty input |
+| 10.3 | [`part-10-data/ch03-capsule-start`](part-10-data/ch03-capsule-start) | 🛠️ Lab: starter code |
+| 10.3 | [`part-10-data/ch03-capsule-solution`](part-10-data/ch03-capsule-solution) | 🛠️ Lab: finished |
+| 10.4 | [`part-10-data/ch04-examples`](part-10-data/ch04-examples) | PKCE, reading a JWT, expiry, forced logout, and a refresh that waits for itself |
+| 10.4 | [`part-10-data/ch04-signin`](part-10-data/ch04-signin) | Credential Manager and BiometricPrompt |
+| 10.4 | [`part-10-data/ch04-refresh-start`](part-10-data/ch04-refresh-start) | 🛠️ Lab: starter code |
+| 10.4 | [`part-10-data/ch04-refresh-solution`](part-10-data/ch04-refresh-solution) | 🛠️ Lab: finished |
+| 10.5 | [`part-10-data/ch05-examples`](part-10-data/ch05-examples) | WebSocket and SSE as a Flow, backoff with jitter, gaps and doubles |
+| 10.5 | [`part-10-data/ch05-stubborn-start`](part-10-data/ch05-stubborn-start) | 🛠️ Lab: starter code |
+| 10.5 | [`part-10-data/ch05-stubborn-solution`](part-10-data/ch05-stubborn-solution) | 🛠️ Lab: finished |
+| 10.6 | [`part-10-data/ch06-room`](part-10-data/ch06-room) | Room 3: relations, indexes, query plans, full-text search, invalidation. And DataStore |
+| 10.6 | [`part-10-data/ch06-prefs`](part-10-data/ch06-prefs) | How long `apply()` stops the main thread |
+| 10.6 | [`part-10-data/ch06-moving-start`](part-10-data/ch06-moving-start) | 🛠️ Lab: starter code |
+| 10.6 | [`part-10-data/ch06-moving-solution`](part-10-data/ch06-moving-solution) | 🛠️ Lab: finished |
+| 10.7 | [`part-10-data/ch07-examples`](part-10-data/ch07-examples) | Stale-while-revalidate, single flight, layers |
+| 10.7 | [`part-10-data/ch07-lru-start`](part-10-data/ch07-lru-start) | 🛠️ Lab: starter code |
+| 10.7 | [`part-10-data/ch07-lru-solution`](part-10-data/ch07-lru-solution) | 🛠️ Lab: finished |
+| 10.8 | [`part-10-data/ch08-examples`](part-10-data/ch08-examples) | RemoteMediator with Room, cursors, merging, vector clocks, a CRDT |
+| 10.8 | [`part-10-data/ch08-worker`](part-10-data/ch08-worker) | The sync engine in WorkManager |
+| 10.8 | [`part-10-data/ch08-tunnel-start`](part-10-data/ch08-tunnel-start) | 🛠️ Lab: starter code |
+| 10.8 | [`part-10-data/ch08-tunnel-solution`](part-10-data/ch08-tunnel-solution) | 🛠️ Lab: finished |
+| 10.9 | [`part-10-data/ch09-pictures`](part-10-data/ch09-pictures) | What a photo costs in memory, and Coil |
+| 10.9 | [`part-10-data/ch09-loader-start`](part-10-data/ch09-loader-start) | 🛠️ Lab: starter code |
+| 10.9 | [`part-10-data/ch09-loader-solution`](part-10-data/ch09-loader-solution) | 🛠️ Lab: finished |
+| 10.10 | [`part-10-data/ch10-examples`](part-10-data/ch10-examples) | Money without Double, splitting, formatting, time zones |
+| 10.10 | [`part-10-data/ch10-till-start`](part-10-data/ch10-till-start) | 🛠️ Lab: starter code |
+| 10.10 | [`part-10-data/ch10-till-solution`](part-10-data/ch10-till-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
