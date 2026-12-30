@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/no_backup"
+        android:label="Swiss Cheese Bank"
+        android:networkSecurityConfig="@xml/network_security_config">
+
+        <activity android:name=".LoginActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".TransferActivity" android:exported="false" />
+
+        <!-- Public on purpose: other apps may show where our branches are. -->
+        <provider
+            android:name=".BranchesProvider"
+            android:authorities="com.androidaccelerator.p15.bank.branches"
+            android:exported="true" />
+    </application>
+</manifest>

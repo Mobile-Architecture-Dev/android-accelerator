@@ -336,5 +336,22 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 14.8 | [`part-14-performance/ch08-scale-solution`](part-14-performance/ch08-scale-solution) | 🛠️ Lab: finished |
 | 14.9 | [`part-14-performance/ch09-budget-start`](part-14-performance/ch09-budget-start) | 🛠️ Lab: starter code |
 | 14.9 | [`part-14-performance/ch09-budget-solution`](part-14-performance/ch09-budget-solution) | 🛠️ Lab: finished |
+| 15.1 | [`part-15-security/ch01-burglar-start`](part-15-security/ch01-burglar-start) | 🛠️ Lab: starter code |
+| 15.1 | [`part-15-security/ch01-burglar-solution`](part-15-security/ch01-burglar-solution) | 🛠️ Lab: finished |
+| 15.2 | [`part-15-security/playground`](part-15-security/playground) | One app for the whole part: Keystore keys, an encrypted session in DataStore, a transfer that you sign with your fingerprint, Play Integrity, two WebView bridges, and a door that opens for everybody |
+| 15.2 | [`part-15-security/ch02-vault-start`](part-15-security/ch02-vault-start) | 🛠️ Lab: starter code |
+| 15.2 | [`part-15-security/ch02-vault-solution`](part-15-security/ch02-vault-solution) | 🛠️ Lab: finished |
+| 15.3 | [`part-15-security/ch03-examples`](part-15-security/ch03-examples) | Real TLS handshakes: a proxy without and with an installed certificate, pins, and a new key that locks out your own customers |
+| 15.3 | [`part-15-security/ch03-locksmith-start`](part-15-security/ch03-locksmith-start) | 🛠️ Lab: starter code |
+| 15.3 | [`part-15-security/ch03-locksmith-solution`](part-15-security/ch03-locksmith-solution) | 🛠️ Lab: finished |
+| 15.4 | [`part-15-security/ch04-doorkeeper-start`](part-15-security/ch04-doorkeeper-start) | 🛠️ Lab: starter code |
+| 15.4 | [`part-15-security/ch04-doorkeeper-solution`](part-15-security/ch04-doorkeeper-solution) | 🛠️ Lab: finished |
+| 15.5 | [`part-15-security/neighbour`](part-15-security/neighbour) | An app without a single permission that tries the doors of the playground and the bank |
+| 15.5 | [`part-15-security/ch05-porter-start`](part-15-security/ch05-porter-start) | 🛠️ Lab: starter code |
+| 15.5 | [`part-15-security/ch05-porter-solution`](part-15-security/ch05-porter-solution) | 🛠️ Lab: finished |
+| 15.6 | [`part-15-security/ch06-consent-start`](part-15-security/ch06-consent-start) | 🛠️ Lab: starter code |
+| 15.6 | [`part-15-security/ch06-consent-solution`](part-15-security/ch06-consent-solution) | 🛠️ Lab: finished |
+| 15.7 | [`part-15-security/ch07-bank-start`](part-15-security/ch07-bank-start) | 🛠️ Lab: starter code. 🧀 Insecure on purpose, with ten holes. Never copy anything from here |
+| 15.7 | [`part-15-security/ch07-bank-solution`](part-15-security/ch07-bank-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.

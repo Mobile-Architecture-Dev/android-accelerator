@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.HIDE_OVERLAY_WINDOWS" />
+
+    <application
+        android:allowBackup="false"
+        android:label="Part 15"
+        android:theme="@style/Plain">
+
+        <activity android:name=".ch02.ApproveActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 🐛 On purpose: it starts whatever a stranger hands over. -->
+        <activity android:name=".ch05.FriendlyDoorActivity" android:exported="true" />
+        <activity android:name=".ch05.SafeActivity" android:exported="false" />
+        <activity android:name=".ch05.PageActivity" android:exported="false" />
+    </application>
+</manifest>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="login">Log in as Ada</string>
+    <string name="account">Hello Ada! You have 9,858.00 francs. To whom should we send them?</string>
+</resources>
