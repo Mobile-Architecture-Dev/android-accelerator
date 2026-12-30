@@ -1,0 +1,19 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Always there, from the first install. Nobody has to run any code. -->
+    <shortcut
+        android:shortcutId="water"
+        android:enabled="true"
+        android:icon="@drawable/ic_drop"
+        android:shortcutShortLabel="@string/water_short"
+        android:shortcutLongLabel="@string/water_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="plants://water" />
+    </shortcut>
+
+    <!-- "A plant shortcut with this category may receive shared pictures." -->
+    <share-target android:targetClass="com.androidaccelerator.p11.ch05.ShareActivity">
+        <data android:mimeType="image/*" />
+        <category android:name="com.androidaccelerator.category.PLANT" />
+    </share-target>
+</shortcuts>

@@ -262,5 +262,22 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 10.10 | [`part-10-data/ch10-examples`](part-10-data/ch10-examples) | Money without Double, splitting, formatting, time zones |
 | 10.10 | [`part-10-data/ch10-till-start`](part-10-data/ch10-till-start) | 🛠️ Lab: starter code |
 | 10.10 | [`part-10-data/ch10-till-solution`](part-10-data/ch10-till-solution) | 🛠️ Lab: finished |
+| 11.1 | [`part-11-background/ch01-examples`](part-11-background/ch01-examples) | Which tool for which job, why a job is waiting, reminders, a wake lock with a limit |
+| 11.1 | [`part-11-background/ch01-quota-start`](part-11-background/ch01-quota-start) | 🛠️ Lab: starter code |
+| 11.1 | [`part-11-background/ch01-quota-solution`](part-11-background/ch01-quota-solution) | 🛠️ Lab: finished |
+| 11.2 | [`part-11-background/ch02-examples`](part-11-background/ch02-examples) | WorkManager: unique work, chains, progress, stop reasons, a worker factory |
+| 11.2 | [`part-11-background/ch02-hilt`](part-11-background/ch02-hilt) | A worker that Hilt builds |
+| 11.2 | [`part-11-background/ch02-postcards-start`](part-11-background/ch02-postcards-start) | 🛠️ Lab: starter code |
+| 11.2 | [`part-11-background/ch02-postcards-solution`](part-11-background/ch02-postcards-solution) | 🛠️ Lab: finished |
+| 11.3 | [`part-11-background/ch03-examples`](part-11-background/ch03-examples) | A foreground service with a type, a user-initiated transfer job, a long-running worker |
+| 11.3 | [`part-11-background/ch03-lighthouse-start`](part-11-background/ch03-lighthouse-start) | 🛠️ Lab: starter code |
+| 11.3 | [`part-11-background/ch03-lighthouse-solution`](part-11-background/ch03-lighthouse-solution) | 🛠️ Lab: finished |
+| 11.4 | [`part-11-background/ch04-examples`](part-11-background/ch04-examples) | Channels, chat with direct reply, a Live Update, a push service |
+| 11.4 | [`part-11-background/ch04-doorman-start`](part-11-background/ch04-doorman-start) | 🛠️ Lab: starter code |
+| 11.4 | [`part-11-background/ch04-doorman-solution`](part-11-background/ch04-doorman-solution) | 🛠️ Lab: finished |
+| 11.5 | [`part-11-background/ch05-examples`](part-11-background/ch05-examples) | Shortcuts, a tile, a share target, a Glance widget, AppFunctions |
+| 11.5 | [`part-11-background/ch05-treasurer-start`](part-11-background/ch05-treasurer-start) | 🛠️ Lab: starter code |
+| 11.5 | [`part-11-background/ch05-treasurer-solution`](part-11-background/ch05-treasurer-solution) | 🛠️ Lab: finished |
+| 11.1–11.5 | [`part-11-background/playground`](part-11-background/playground) | An app to try all of Part 11 on a phone: crash, force stop, restart, Doze |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
