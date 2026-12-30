@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Everything here is exported, so that adb and the benchmarks can start it. Don't copy that into a real app. -->
+    <application
+        android:name=".ch02.ShopApp"
+        android:label="Part 14"
+        android:theme="@style/Shop">
+
+        <!-- Lets Perfetto and Macrobenchmark look into the release build. -->
+        <profileable android:shell="true" tools:targetApi="29" />
+
+        <activity android:name=".ch02.ShopActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <receiver android:name=".ch02.StartModeReceiver" android:exported="true" />
+        <provider android:name=".ch02.AdsSdkProvider" android:authorities="com.androidaccelerator.p14.ads" android:exported="false" />
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="com.androidaccelerator.p14.androidx-startup"
+            android:exported="false"
+            tools:node="merge">
+            <meta-data android:name="com.androidaccelerator.p14.ch02.CrashReporterInitializer" android:value="androidx.startup" />
+        </provider>
+
+        <activity android:name=".ch01.FeedActivity" android:exported="true" />
+        <activity android:name=".ch03.FramesActivity" android:exported="true" />
+        <activity android:name=".ch04.MemoryActivity" android:exported="true" />
+        <activity android:name=".ch04.LeakyActivity" android:exported="false" />
+        <activity android:name=".ch05.AnrActivity" android:exported="true" />
+        <receiver android:name=".ch05.SlowReceiver" android:exported="true" />
+        <activity android:name=".ch06.CrashActivity" android:exported="true" />
+    </application>
+</manifest>

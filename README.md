@@ -315,5 +315,26 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 13.5 | [`part-13-testing/ch05-checkout`](part-13-testing/ch05-checkout) | A module that uses that fake |
 | 13.5 | [`part-13-testing/ch05-office-start`](part-13-testing/ch05-office-start) | 🛠️ Lab: starter code |
 | 13.5 | [`part-13-testing/ch05-office-solution`](part-13-testing/ch05-office-solution) | 🛠️ Lab: finished |
+| 14.1 | [`part-14-performance/playground`](part-14-performance/playground) | One app for the whole part: a feed that stutters, a slow bakery, frames that are late for three different reasons, a leak, ANRs, crashes in Kotlin and C, a phone that profiles itself |
+| 14.1 | [`part-14-performance/macrobenchmark`](part-14-performance/macrobenchmark) | Start time and scrolling, measured from outside. Also creates the Baseline Profile and the Startup Profile |
+| 14.1 | [`part-14-performance/microbenchmark`](part-14-performance/microbenchmark) | What does a coroutine cost? And a new formatter every time? |
+| 14.1 | [`part-14-performance/ch01-camera-start`](part-14-performance/ch01-camera-start) | 🛠️ Lab: starter code |
+| 14.1 | [`part-14-performance/ch01-camera-solution`](part-14-performance/ch01-camera-solution) | 🛠️ Lab: finished |
+| 14.2 | [`part-14-performance/ch02-opening-start`](part-14-performance/ch02-opening-start) | 🛠️ Lab: starter code |
+| 14.2 | [`part-14-performance/ch02-opening-solution`](part-14-performance/ch02-opening-solution) | 🛠️ Lab: finished |
+| 14.3 | [`part-14-performance/ch03-court-start`](part-14-performance/ch03-court-start) | 🛠️ Lab: starter code |
+| 14.3 | [`part-14-performance/ch03-court-solution`](part-14-performance/ch03-court-solution) | 🛠️ Lab: finished |
+| 14.4 | [`part-14-performance/ch04-balloons-start`](part-14-performance/ch04-balloons-start) | 🛠️ Lab: starter code |
+| 14.4 | [`part-14-performance/ch04-balloons-solution`](part-14-performance/ch04-balloons-solution) | 🛠️ Lab: finished |
+| 14.5 | [`part-14-performance/ch05-traffic-start`](part-14-performance/ch05-traffic-start) | 🛠️ Lab: starter code |
+| 14.5 | [`part-14-performance/ch05-traffic-solution`](part-14-performance/ch05-traffic-solution) | 🛠️ Lab: finished |
+| 14.6 | [`part-14-performance/ch06-doctor-start`](part-14-performance/ch06-doctor-start) | 🛠️ Lab: starter code |
+| 14.6 | [`part-14-performance/ch06-doctor-solution`](part-14-performance/ch06-doctor-solution) | 🛠️ Lab: finished |
+| 14.7 | [`part-14-performance/ch07-courier-start`](part-14-performance/ch07-courier-start) | 🛠️ Lab: starter code |
+| 14.7 | [`part-14-performance/ch07-courier-solution`](part-14-performance/ch07-courier-solution) | 🛠️ Lab: finished |
+| 14.8 | [`part-14-performance/ch08-scale-start`](part-14-performance/ch08-scale-start) | 🛠️ Lab: starter code |
+| 14.8 | [`part-14-performance/ch08-scale-solution`](part-14-performance/ch08-scale-solution) | 🛠️ Lab: finished |
+| 14.9 | [`part-14-performance/ch09-budget-start`](part-14-performance/ch09-budget-start) | 🛠️ Lab: starter code |
+| 14.9 | [`part-14-performance/ch09-budget-solution`](part-14-performance/ch09-budget-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.

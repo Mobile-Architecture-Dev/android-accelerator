@@ -68,6 +68,11 @@ screenshot = "0.0.1-alpha18"
 pitest-plugin = "1.19.0"
 pitest-core = "1.31.1"
 pitest-junit5 = "1.2.3"
+benchmark = "1.5.0"
+metrics = "1.0.0"
+tracing = "2.0.5"
+profileinstaller = "1.4.1"
+leakcanary = "2.14"
 
 [libraries]
 coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
@@ -199,8 +204,17 @@ androidx-uiautomator = { module = "androidx.test.uiautomator:uiautomator", versi
 roborazzi = { module = "io.github.takahirom.roborazzi:roborazzi", version.ref = "roborazzi" }
 roborazzi-compose = { module = "io.github.takahirom.roborazzi:roborazzi-compose", version.ref = "roborazzi" }
 screenshot-validation-api = { module = "com.android.tools.screenshot:screenshot-validation-api", version.ref = "screenshot" }
+androidx-benchmark-macro = { module = "androidx.benchmark:benchmark-macro-junit4", version.ref = "benchmark" }
+androidx-benchmark-micro = { module = "androidx.benchmark:benchmark-junit4", version.ref = "benchmark" }
+androidx-metrics = { module = "androidx.metrics:metrics-performance", version.ref = "metrics" }
+androidx-tracing = { module = "androidx.tracing:tracing", version.ref = "tracing" }
+androidx-profileinstaller = { module = "androidx.profileinstaller:profileinstaller", version.ref = "profileinstaller" }
+leakcanary = { module = "com.squareup.leakcanary:leakcanary-android", version.ref = "leakcanary" }
 
 [plugins]
+android-test = { id = "com.android.test", version.ref = "agp" }
+benchmark = { id = "androidx.benchmark", version.ref = "benchmark" }
+baselineprofile = { id = "androidx.baselineprofile", version.ref = "benchmark" }
 android-application = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
 kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin" }
