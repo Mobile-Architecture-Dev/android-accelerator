@@ -353,5 +353,34 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 15.6 | [`part-15-security/ch06-consent-solution`](part-15-security/ch06-consent-solution) | 🛠️ Lab: finished |
 | 15.7 | [`part-15-security/ch07-bank-start`](part-15-security/ch07-bank-start) | 🛠️ Lab: starter code. 🧀 Insecure on purpose, with ten holes. Never copy anything from here |
 | 15.7 | [`part-15-security/ch07-bank-solution`](part-15-security/ch07-bank-solution) | 🛠️ Lab: finished |
+| 16.1 | [`part-16-build/ch01-examples`](part-16-build/ch01-examples) | Phases, lazy tasks, inputs and outputs, version conflicts, and `buildSrc`, each checked with a real Gradle build |
+| 16.1 | [`part-16-build/ch01-elephant-start`](part-16-build/ch01-elephant-start) | 🛠️ Lab: starter code |
+| 16.1 | [`part-16-build/ch01-elephant-solution`](part-16-build/ch01-elephant-solution) | 🛠️ Lab: finished |
+| 16.2 | [`part-16-build/ch02-examples`](part-16-build/ch02-examples) | Flavors, build types, source sets, and the variant API of AGP 9 |
+| 16.2 | [`part-16-build/ch02-wardrobe-start`](part-16-build/ch02-wardrobe-start) | 🛠️ Lab: starter code |
+| 16.2 | [`part-16-build/ch02-wardrobe-solution`](part-16-build/ch02-wardrobe-solution) | 🛠️ Lab: finished |
+| 16.3 | [`part-16-build/ch03-consultant`](part-16-build/ch03-consultant) | Runs the real R8 on small programs, without a device. Used by the examples and the lab |
+| 16.3 | [`part-16-build/ch03-examples`](part-16-build/ch03-examples) | What R8 removes, renames, and breaks, as tests |
+| 16.3 | [`part-16-build/ch03-app`](part-16-build/ch03-app) | A small release app with a crash to retrace. The commands are in `ShopActivity.kt` |
+| 16.3 | [`part-16-build/ch03-loft-start`](part-16-build/ch03-loft-start) | 🛠️ Lab: starter code |
+| 16.3 | [`part-16-build/ch03-loft-solution`](part-16-build/ch03-loft-solution) | 🛠️ Lab: finished |
+| 16.4 | [`part-16-build/ch04-examples`](part-16-build/ch04-examples) | Configuration cache, build cache, workers, and compile avoidance as tests |
+| 16.4 | [`part-16-build/ch04-snail-start`](part-16-build/ch04-snail-start) | 🛠️ Lab: starter code |
+| 16.4 | [`part-16-build/ch04-snail-solution`](part-16-build/ch04-snail-solution) | 🛠️ Lab: finished |
+| 16.5 | [`part-16-build/ch05-lint-rules`](part-16-build/ch05-lint-rules) | Two lint rules of our own, with tests |
+| 16.5 | [`part-16-build/ch05-app`](part-16-build/ch05-app) | A module that uses them, with a baseline |
+| 16.5 | [`part-16-build/ch05-examples`](part-16-build/ch05-examples) | Konsist tests, and a check of the module graph |
+| 16.5 | [`part-16-build/ch05-tools`](part-16-build/ch05-tools) | Spotless, detekt, and Git hooks. A Gradle build of its own |
+| 16.5 | [`part-16-build/ch05-bouncer-start`](part-16-build/ch05-bouncer-start) | 🛠️ Lab: starter code |
+| 16.5 | [`part-16-build/ch05-bouncer-solution`](part-16-build/ch05-bouncer-solution) | 🛠️ Lab: finished |
+| 16.6 | [`part-16-build/ch06-processor`](part-16-build/ch06-processor) | A KSP processor that writes `testOrder(…)`, with tests |
+| 16.6 | [`part-16-build/ch06-annotations`](part-16-build/ch06-annotations) | Its annotation |
+| 16.6 | [`part-16-build/ch06-consumer`](part-16-build/ch06-consumer) | A module that uses the processor |
+| 16.6 | [`part-16-build/ch06-incremental`](part-16-build/ch06-incremental) | What KSP looks at again after a change, and test shards |
+| 16.6 | [`part-16-build/ch06-ci`](part-16-build/ch06-ci) | Two example workflows for GitHub Actions. Not active, and never run |
+| 16.6 | [`part-16-build/ch06-postoffice-annotations`](part-16-build/ch06-postoffice-annotations) | 🛠️ Lab: the annotation |
+| 16.6 | [`part-16-build/ch06-postoffice-start`](part-16-build/ch06-postoffice-start) | 🛠️ Lab: starter code |
+| 16.6 | [`part-16-build/ch06-postoffice-solution`](part-16-build/ch06-postoffice-solution) | 🛠️ Lab: finished |
+| 16 | [`part-16-build/testkit`](part-16-build/testkit) | A small helper that creates a project in a temporary folder and runs Gradle on it |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.

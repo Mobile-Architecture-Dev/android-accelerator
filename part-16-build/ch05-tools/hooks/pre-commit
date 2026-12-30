@@ -1,0 +1,7 @@
+#!/bin/sh
+# Fast things only: a hook that takes a minute is a hook that people switch off.
+if ! git diff --cached --name-only --diff-filter=ACM | grep -q '\.kt$'; then exit 0; fi
+./gradlew --quiet spotlessCheck || {
+    echo "Not formatted. Run ./gradlew spotlessApply, and add the files again."
+    exit 1
+}

@@ -1,0 +1,2 @@
+#!/bin/sh
+./gradlew --quiet detekt || { echo "detekt found something. See the lines above."; exit 1; }

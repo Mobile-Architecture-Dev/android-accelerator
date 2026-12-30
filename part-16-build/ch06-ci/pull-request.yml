@@ -1,0 +1,49 @@
+name: Pull request
+
+on:
+  pull_request:
+  merge_group: # Without this line a merge queue waits forever.
+  push:
+    branches: [main] # Fills the cache that all pull requests read.
+
+permissions:
+  contents: read
+
+concurrency: # A new push makes the old run useless.
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 21 }
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          cache-read-only: ${{ github.ref != 'refs/heads/main' }}
+      - run: ./gradlew spotlessCheck detekt lintDebug
+
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0, 1, 2, 3] }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 21 }
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          cache-read-only: ${{ github.ref != 'refs/heads/main' }}
+      - run: ./gradlew testShard -Pshard=${{ matrix.shard }} -Pshards=4
+
+  gate: # The only required check. The jobs behind it may change their names.
+    if: always()
+    needs: [check, test]
+    runs-on: ubuntu-latest
+    steps:
+      - run: test "${{ needs.check.result }} ${{ needs.test.result }}" = "success success"

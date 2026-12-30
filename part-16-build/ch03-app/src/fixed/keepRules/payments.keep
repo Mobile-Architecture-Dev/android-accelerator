@@ -1,0 +1,2 @@
+# PaymentLoader creates these by name. The name comes from the server.
+-keep class * implements com.androidaccelerator.p16.release.Payment { <init>(); }
