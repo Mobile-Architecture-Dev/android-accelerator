@@ -295,5 +295,25 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 12.5 | [`part-12-device/ch05-nurse-start`](part-12-device/ch05-nurse-start) | 🛠️ Lab: starter code |
 | 12.5 | [`part-12-device/ch05-nurse-solution`](part-12-device/ch05-nurse-solution) | 🛠️ Lab: finished |
 | 12.1–12.5 | [`part-12-device/playground`](part-12-device/playground) | An app to try Part 12 on a phone: location, network, film, camera, sensors |
+| 13.1 | [`part-13-testing/ch01-examples`](part-13-testing/ch01-examples) | One shop, tested with fakes and with mocks, and what a refactoring and a bug do to both. A clock from outside |
+| 13.1 | [`part-13-testing/ch01-stunt-start`](part-13-testing/ch01-stunt-start) | 🛠️ Lab: starter code |
+| 13.1 | [`part-13-testing/ch01-stunt-solution`](part-13-testing/ch01-stunt-solution) | 🛠️ Lab: finished |
+| 13.2 | [`part-13-testing/ch02-examples`](part-13-testing/ch02-examples) | JUnit 6 with parameters, Truth, AssertK, MockK and Mockito, four traps with mocks, a ViewModel, a web server, a database in memory |
+| 13.2 | [`part-13-testing/ch02-inspector-start`](part-13-testing/ch02-inspector-start) | 🛠️ Lab: starter code |
+| 13.2 | [`part-13-testing/ch02-inspector-solution`](part-13-testing/ch02-inspector-solution) | 🛠️ Lab: finished |
+| 13.3 | [`part-13-testing/ch03-examples`](part-13-testing/ch03-examples) | The same Compose and Espresso tests on the JVM and on a device, where Robolectric gives another answer, UI Automator |
+| 13.3 | [`part-13-testing/ch03-hilt`](part-13-testing/ch03-hilt) | Hilt in tests: a web server for all tests, a clock for one class |
+| 13.3 | [`part-13-testing/ch03-robot-start`](part-13-testing/ch03-robot-start) | 🛠️ Lab: starter code |
+| 13.3 | [`part-13-testing/ch03-robot-solution`](part-13-testing/ch03-robot-solution) | 🛠️ Lab: finished |
+| 13.4 | [`part-13-testing/ch04-roborazzi`](part-13-testing/ch04-roborazzi) | One card, five screenshots with Roborazzi |
+| 13.4 | [`part-13-testing/ch04-paparazzi`](part-13-testing/ch04-paparazzi) | The same card with Paparazzi |
+| 13.4 | [`part-13-testing/ch04-previews`](part-13-testing/ch04-previews) | The same card, from its previews |
+| 13.4 | [`part-13-testing/ch04-twins-start`](part-13-testing/ch04-twins-start) | 🛠️ Lab: starter code |
+| 13.4 | [`part-13-testing/ch04-twins-solution`](part-13-testing/ch04-twins-solution) | 🛠️ Lab: finished |
+| 13.5 | [`part-13-testing/ch05-examples`](part-13-testing/ch05-examples) | Reasons for flaky tests, the odds, affected modules, a contract check, mutation testing |
+| 13.5 | [`part-13-testing/ch05-orders`](part-13-testing/ch05-orders) | A module that brings its own fake, as a test fixture |
+| 13.5 | [`part-13-testing/ch05-checkout`](part-13-testing/ch05-checkout) | A module that uses that fake |
+| 13.5 | [`part-13-testing/ch05-office-start`](part-13-testing/ch05-office-start) | 🛠️ Lab: starter code |
+| 13.5 | [`part-13-testing/ch05-office-solution`](part-13-testing/ch05-office-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
