@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Shop with extras</string>
+    <!-- Play shows this name if it asks for permission. That's why it has to be in the base module. -->
+    <string name="scanner_title">Scanner</string>
+</resources>

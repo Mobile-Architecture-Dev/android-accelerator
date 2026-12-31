@@ -382,5 +382,25 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 16.6 | [`part-16-build/ch06-postoffice-start`](part-16-build/ch06-postoffice-start) | 🛠️ Lab: starter code |
 | 16.6 | [`part-16-build/ch06-postoffice-solution`](part-16-build/ch06-postoffice-solution) | 🛠️ Lab: finished |
 | 16 | [`part-16-build/testkit`](part-16-build/testkit) | A small helper that creates a project in a temporary folder and runs Gradle on it |
+| 17.1 | [`part-17-shipping/ch01-examples`](part-17-shipping/ch01-examples) | A small model of a track: percentages, halt, and version codes |
+| 17.1 | [`part-17-shipping/ch01-captain-start`](part-17-shipping/ch01-captain-start) | 🛠️ Lab: starter code |
+| 17.1 | [`part-17-shipping/ch01-captain-solution`](part-17-shipping/ch01-captain-solution) | 🛠️ Lab: finished |
+| 17.2 | [`part-17-shipping/ch02-examples`](part-17-shipping/ch02-examples) | In-app updates and reviews, tested with the fakes of the libraries |
+| 17.2 | [`part-17-shipping/ch02-app`](part-17-shipping/ch02-app) | An app that loads a module on demand. `installLikePlay` tries it on an emulator |
+| 17.2 | [`part-17-shipping/ch02_scanner`](part-17-shipping/ch02_scanner) | The module that comes later |
+| 17.2 | [`part-17-shipping/ch02-gate-start`](part-17-shipping/ch02-gate-start) | 🛠️ Lab: starter code |
+| 17.2 | [`part-17-shipping/ch02-gate-solution`](part-17-shipping/ch02-gate-solution) | 🛠️ Lab: finished |
+| 17.3 | [`part-17-shipping/ch03-examples`](part-17-shipping/ch03-examples) | Typed flags, snapshots, best-before dates, and a generator for all pairs |
+| 17.3 | [`part-17-shipping/ch03-fusebox-start`](part-17-shipping/ch03-fusebox-start) | 🛠️ Lab: starter code |
+| 17.3 | [`part-17-shipping/ch03-fusebox-solution`](part-17-shipping/ch03-fusebox-solution) | 🛠️ Lab: finished |
+| 17.4 | [`part-17-shipping/ch04-examples`](part-17-shipping/ch04-examples) | What old apps do with new answers, the long tail, and a timetable |
+| 17.4 | [`part-17-shipping/ch04-museum-start`](part-17-shipping/ch04-museum-start) | 🛠️ Lab: starter code |
+| 17.4 | [`part-17-shipping/ch04-museum-solution`](part-17-shipping/ch04-museum-solution) | 🛠️ Lab: finished |
+| 17.5 | [`part-17-shipping/ch05-examples`](part-17-shipping/ch05-examples) | Bucketing, sample ratio mismatch, peeking, and sampling, as simulations |
+| 17.5 | [`part-17-shipping/ch05-switchboard-start`](part-17-shipping/ch05-switchboard-start) | 🛠️ Lab: starter code |
+| 17.5 | [`part-17-shipping/ch05-switchboard-solution`](part-17-shipping/ch05-switchboard-solution) | 🛠️ Lab: finished |
+| 17.6 | [`part-17-shipping/ch06-examples`](part-17-shipping/ch06-examples) | The app's side of a purchase with the Play Billing Library |
+| 17.6 | [`part-17-shipping/ch06-cashier-start`](part-17-shipping/ch06-cashier-start) | 🛠️ Lab: starter code |
+| 17.6 | [`part-17-shipping/ch06-cashier-solution`](part-17-shipping/ch06-cashier-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
