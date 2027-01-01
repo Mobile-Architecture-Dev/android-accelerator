@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" tools:node="remove" />
+    <application>
+        <provider android:name="com.androidaccelerator.p18.parcel.ParcelStarter"
+            android:authorities="${applicationId}.parcel-starter" tools:node="remove" />
+    </application>
+</manifest>

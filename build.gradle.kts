@@ -15,4 +15,5 @@ plugins {
     alias(libs.plugins.roborazzi) apply false
     alias(libs.plugins.paparazzi) apply false
     alias(libs.plugins.pitest) apply false
+    alias(libs.plugins.shadow) apply false
 }

@@ -1,0 +1,4 @@
+<resources>
+    <string name="parcel_on_its_way">On its way</string>
+    <string name="parcel_internal_debug">debug</string>
+</resources>

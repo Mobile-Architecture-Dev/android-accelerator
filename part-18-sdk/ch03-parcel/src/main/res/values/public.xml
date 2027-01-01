@@ -1,0 +1,4 @@
+<resources>
+    <!-- As soon as one is public, all the others are private. -->
+    <public name="parcel_on_its_way" type="string" />
+</resources>

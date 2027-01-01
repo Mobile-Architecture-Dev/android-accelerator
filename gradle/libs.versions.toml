@@ -83,6 +83,7 @@ play-billing = "9.2.1"
 play-app-update = "2.1.0"
 play-review = "2.0.2"
 play-feature-delivery = "2.1.0"
+shadow = "9.6.1"
 
 [libraries]
 coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
@@ -236,8 +237,10 @@ play-billing = { module = "com.android.billingclient:billing-ktx", version.ref =
 play-app-update = { module = "com.google.android.play:app-update-ktx", version.ref = "play-app-update" }
 play-review = { module = "com.google.android.play:review-ktx", version.ref = "play-review" }
 play-feature-delivery = { module = "com.google.android.play:feature-delivery-ktx", version.ref = "play-feature-delivery" }
+kotlin-compiler = { module = "org.jetbrains.kotlin:kotlin-compiler-embeddable", version.ref = "kotlin" }
 
 [plugins]
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
 android-dynamic-feature = { id = "com.android.dynamic-feature", version.ref = "agp" }
 android-test = { id = "com.android.test", version.ref = "agp" }
 benchmark = { id = "androidx.benchmark", version.ref = "benchmark" }

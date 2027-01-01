@@ -402,5 +402,26 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 17.6 | [`part-17-shipping/ch06-examples`](part-17-shipping/ch06-examples) | The app's side of a purchase with the Play Billing Library |
 | 17.6 | [`part-17-shipping/ch06-cashier-start`](part-17-shipping/ch06-cashier-start) | 🛠️ Lab: starter code |
 | 17.6 | [`part-17-shipping/ch06-cashier-solution`](part-17-shipping/ch06-cashier-solution) | 🛠️ Lab: finished |
+| 18.1 | [`part-18-sdk/ch01-examples`](part-18-sdk/ch01-examples) | A scale for libraries: with and without R8 |
+| 18.1 | [`part-18-sdk/ch01-shelter-start`](part-18-sdk/ch01-shelter-start) | 🛠️ Lab: starter code |
+| 18.1 | [`part-18-sdk/ch01-shelter-solution`](part-18-sdk/ch01-shelter-solution) | 🛠️ Lab: finished |
+| 18.2 | [`part-18-sdk/ch02-sdk`](part-18-sdk/ch02-sdk) | PayKit, a small payments SDK with explicit API mode, a checked API file, and a test in Java |
+| 18.2 | [`part-18-sdk/ch02-compat`](part-18-sdk/ch02-compat) | 17 changes to a library, tried with an old app and with a new one |
+| 18.2 | [`part-18-sdk/ch02-guest-start`](part-18-sdk/ch02-guest-start) | 🛠️ Lab: starter code |
+| 18.2 | [`part-18-sdk/ch02-guest-solution`](part-18-sdk/ch02-guest-solution) | 🛠️ Lab: finished |
+| 18.3 | [`part-18-sdk/ch03-parcel`](part-18-sdk/ch03-parcel) | An Android library that is published into a folder |
+| 18.3 | [`part-18-sdk/ch03-bom`](part-18-sdk/ch03-bom) | Its BOM |
+| 18.3 | [`part-18-sdk/ch03-app`](part-18-sdk/ch03-app) | Two apps that use it: one trusts its manifest, the other one reads it first |
+| 18.3 | [`part-18-sdk/ch03-examples`](part-18-sdk/ch03-examples) | Opens the AAR, the POM, and the merged manifests |
+| 18.3 | [`part-18-sdk/ch03-stowaway`](part-18-sdk/ch03-stowaway) | Gson under another name (relocation) |
+| 18.3 | [`part-18-sdk/ch03-stamp-start`](part-18-sdk/ch03-stamp-start) | 🛠️ Lab: starter code |
+| 18.3 | [`part-18-sdk/ch03-stamp-solution`](part-18-sdk/ch03-stamp-solution) | 🛠️ Lab: finished |
+| 18.4 | [`part-18-sdk/ch04-repos`](part-18-sdk/ch04-repos) | Four small repositories in one folder. `play.sh` plays their week |
+| 18.4 | [`part-18-sdk/ch04-tower-start`](part-18-sdk/ch04-tower-start) | 🛠️ Lab: starter code |
+| 18.4 | [`part-18-sdk/ch04-tower-solution`](part-18-sdk/ch04-tower-solution) | 🛠️ Lab: finished |
+| 18.5 | [`part-18-sdk/ch05-scale`](part-18-sdk/ch05-scale) | The same app without an SDK, with it, and with broad keep rules. Run `weigh` |
+| 18.5 | [`part-18-sdk/ch05-examples`](part-18-sdk/ch05-examples) | Which combinations of versions to test |
+| 18.5 | [`part-18-sdk/ch05-diary-start`](part-18-sdk/ch05-diary-start) | 🛠️ Lab: starter code |
+| 18.5 | [`part-18-sdk/ch05-diary-solution`](part-18-sdk/ch05-diary-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.

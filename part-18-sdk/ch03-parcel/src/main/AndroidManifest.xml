@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Only for one rarely used function. And now in every app that uses us. -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <application>
+        <provider
+            android:name=".ParcelStarter"
+            android:authorities="${applicationId}.parcel-starter"
+            android:exported="false" />
+    </application>
+</manifest>
