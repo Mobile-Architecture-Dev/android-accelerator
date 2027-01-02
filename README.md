@@ -12,6 +12,8 @@ cd android-accelerator
 
 You need JDK 17 or newer and the Android SDK. Android Studio brings both. If the build asks for a missing SDK platform, install it in the SDK Manager. The whole build needs up to 6 GB of memory. If your computer has less, build only the module you're working on. `main` always builds, and it contains the starter code and the finished version of every lab.
 
+Part 19 also builds for the iPhone. The first time, Gradle downloads the Kotlin/Native compiler for that (more than 1 GB). On a Mac, you need Xcode for it. If you don't have Xcode, build only the modules you're working on.
+
 ## Do a lab
 
 Each lab has two folders next to each other:
@@ -423,5 +425,17 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 18.5 | [`part-18-sdk/ch05-examples`](part-18-sdk/ch05-examples) | Which combinations of versions to test |
 | 18.5 | [`part-18-sdk/ch05-diary-start`](part-18-sdk/ch05-diary-start) | 🛠️ Lab: starter code |
 | 18.5 | [`part-18-sdk/ch05-diary-solution`](part-18-sdk/ch05-diary-solution) | 🛠️ Lab: finished |
+| 19.1 | [`part-19-kmp/ch01-shared`](part-19-kmp/ch01-shared) | Prices, Ktor, and price formats in shared code, tested on the JVM, Android, and the iPhone simulator |
+| 19.1 | [`part-19-kmp/ch01-room`](part-19-kmp/ch01-room) | A Room 3 database on the JVM and the iPhone simulator |
+| 19.1 | [`part-19-kmp/ch01-bill-start`](part-19-kmp/ch01-bill-start) | 🛠️ Lab: starter code |
+| 19.1 | [`part-19-kmp/ch01-bill-solution`](part-19-kmp/ch01-bill-solution) | 🛠️ Lab: finished |
+| 19.2 | [`part-19-kmp/ch02-bridge`](part-19-kmp/ch02-bridge) | Shared code seen from Swift. `./run.sh` needs a Mac with Xcode |
+| 19.2 | [`part-19-kmp/ch02-skie`](part-19-kmp/ch02-skie) | The same with SKIE |
+| 19.2 | [`part-19-kmp/ch02-screen`](part-19-kmp/ch02-screen) | A shared Compose card in a small SwiftUI app. `./run.sh` starts it |
+| 19.2 | [`part-19-kmp/ch02-front-door-start`](part-19-kmp/ch02-front-door-start) | 🛠️ Lab: starter code |
+| 19.2 | [`part-19-kmp/ch02-front-door-solution`](part-19-kmp/ch02-front-door-solution) | 🛠️ Lab: finished |
+| 19.3 | [`part-19-kmp/ch03-examples`](part-19-kmp/ch03-examples) | A scorecard that shows how shaky it is, and what sharing saves |
+| 19.3 | [`part-19-kmp/ch03-pilot-start`](part-19-kmp/ch03-pilot-start) | 🛠️ Lab: starter code |
+| 19.3 | [`part-19-kmp/ch03-pilot-solution`](part-19-kmp/ch03-pilot-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
