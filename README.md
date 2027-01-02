@@ -473,5 +473,23 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 21.15 | [`part-21-system-design/ch15-examples`](part-21-system-design/ch15-examples) | A queue with limits, and `If-Range` |
 | 21.16 | [`part-21-system-design/ch16-examples`](part-21-system-design/ch16-examples) | Blocks, a catalog, and a cleaner for unknown ones |
 | 21.17 | [`part-21-system-design/ch17-examples`](part-21-system-design/ch17-examples) | Who's affected by a change, forbidden arrows, mini apps |
+| 22.1 | [`part-22-coding-interviews/ch01-examples`](part-22-coding-interviews/ch01-examples) | The 14 patterns, problems from real apps, and Kotlin traps. The 120-problem list is in `SIDE-QUEST.md` |
+| 22.1 | [`part-22-coding-interviews/ch01-plain-start`](part-22-coding-interviews/ch01-plain-start) | 🛠️ Lab: starter code |
+| 22.1 | [`part-22-coding-interviews/ch01-plain-solution`](part-22-coding-interviews/ch01-plain-solution) | 🛠️ Lab: finished |
+| 22.2 | [`part-22-coding-interviews/ch02-examples`](part-22-coding-interviews/ch02-examples) | Cache with expiry, rate limiter, retry, blocking queue, small HandlerThread, a lock tree without a big lock, and coroutine versions |
+| 22.2 | [`part-22-coding-interviews/ch02-locktree-start`](part-22-coding-interviews/ch02-locktree-start) | 🛠️ Lab: starter code |
+| 22.2 | [`part-22-coding-interviews/ch02-locktree-solution`](part-22-coding-interviews/ch02-locktree-solution) | 🛠️ Lab: finished |
+| 22.3 | [`part-22-coding-interviews/ch03-examples`](part-22-coding-interviews/ch03-examples) | Splitwise, tic-tac-toe, snakes and ladders, elevator, notifications, calendar |
+| 22.3 | [`part-22-coding-interviews/ch03-parking-start`](part-22-coding-interviews/ch03-parking-start) | 🛠️ Lab: starter code |
+| 22.3 | [`part-22-coding-interviews/ch03-parking-solution`](part-22-coding-interviews/ch03-parking-solution) | 🛠️ Lab: finished |
+| 22.4 | [`part-22-coding-interviews/ch04-drills-start`](part-22-coding-interviews/ch04-drills-start) | 🛠️ Lab: four app drills, starter code |
+| 22.4 | [`part-22-coding-interviews/ch04-drills-solution`](part-22-coding-interviews/ch04-drills-solution) | 🛠️ Lab: finished, with a grading sheet in `RUBRIC.md` |
+| 22.5 | [`part-22-coding-interviews/ch05-pocket-start`](part-22-coding-interviews/ch05-pocket-start) | 🛠️ Lab: a rejected take-home |
+| 22.5 | [`part-22-coding-interviews/ch05-pocket-solution`](part-22-coding-interviews/ch05-pocket-solution) | 🛠️ Lab: repaired, with a review and a README that sells |
+| 22.6 | [`part-22-coding-interviews/ch06-gauntlet-start`](part-22-coding-interviews/ch06-gauntlet-start) | 🛠️ Lab: 15 pull requests, 14 with a bug |
+| 22.6 | [`part-22-coding-interviews/ch06-gauntlet-solution`](part-22-coding-interviews/ch06-gauntlet-solution) | 🛠️ Lab: repaired, with `ANSWERS.md` |
+| 22.7 | [`part-22-coding-interviews/ch07-examples`](part-22-coding-interviews/ch07-examples) | A draft that passes its tests and is still wrong, and comparing interviewers |
+| 22.7 | [`part-22-coding-interviews/ch07-kiosk-start`](part-22-coding-interviews/ch07-kiosk-start) | 🛠️ Lab: starter code |
+| 22.7 | [`part-22-coding-interviews/ch07-kiosk-solution`](part-22-coding-interviews/ch07-kiosk-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.

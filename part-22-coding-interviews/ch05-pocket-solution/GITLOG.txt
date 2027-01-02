@@ -1,0 +1,8 @@
+7d21b0e README: decisions, and what's missing
+c0a9e44 Say "nothing found" instead of showing an empty list
+5b7f310 Keep the search after process death
+e18c2d9 Show an error with a retry, and not an empty account
+91d4a06 Add a search that ignores upper and lower case
+3fa27b8 Calculate the balance with BigDecimal
+aa60c15 Show the transactions in a list
+0c4e9d2 Empty project with a fake API

@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:label="Drills (start)" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:supportsRtl="true">
+        <activity android:name=".MenuActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".catalog.CatalogActivity" />
+        <activity android:name=".cart.CartActivity" />
+        <activity android:name=".chat.ChatActivity" />
+        <activity android:name=".converter.ConverterActivity" />
+    </application>
+</manifest>
