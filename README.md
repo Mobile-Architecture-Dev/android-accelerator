@@ -437,5 +437,12 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 19.3 | [`part-19-kmp/ch03-examples`](part-19-kmp/ch03-examples) | A scorecard that shows how shaky it is, and what sharing saves |
 | 19.3 | [`part-19-kmp/ch03-pilot-start`](part-19-kmp/ch03-pilot-start) | 🛠️ Lab: starter code |
 | 19.3 | [`part-19-kmp/ch03-pilot-solution`](part-19-kmp/ch03-pilot-solution) | 🛠️ Lab: finished |
+| 20.1 | [`part-20-ai/ch01-android`](part-20-ai/ch01-android) | Text recognition, Gemini Nano, Firebase AI Logic, and LiteRT-LM. The tests need a phone or an emulator |
+| 20.1 | [`part-20-ai/ch01-examples`](part-20-ai/ch01-examples) | Checking answers, permissions for a model, costs, and evals |
+| 20.1 | [`part-20-ai/ch01-companion-start`](part-20-ai/ch01-companion-start) | 🛠️ Lab: starter code |
+| 20.1 | [`part-20-ai/ch01-companion-solution`](part-20-ai/ch01-companion-solution) | 🛠️ Lab: finished |
+| 20.2 | [`part-20-ai/ch02-examples`](part-20-ai/ch02-examples) | A draft and its review, a cache that loads twice, and honest numbers |
+| 20.2 | [`part-20-ai/ch02-traps-start`](part-20-ai/ch02-traps-start) | 🛠️ Lab: starter code |
+| 20.2 | [`part-20-ai/ch02-traps-solution`](part-20-ai/ch02-traps-solution) | 🛠️ Lab: finished |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
