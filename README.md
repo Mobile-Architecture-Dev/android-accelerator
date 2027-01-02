@@ -444,5 +444,34 @@ Some starter tests fail until you finish the lab. `./gradlew build` skips those,
 | 20.2 | [`part-20-ai/ch02-examples`](part-20-ai/ch02-examples) | A draft and its review, a cache that loads twice, and honest numbers |
 | 20.2 | [`part-20-ai/ch02-traps-start`](part-20-ai/ch02-traps-start) | 🛠️ Lab: starter code |
 | 20.2 | [`part-20-ai/ch02-traps-solution`](part-20-ai/ch02-traps-solution) | 🛠️ Lab: finished |
+| 21.1 | [`part-21-system-design/ch01-examples`](part-21-system-design/ch01-examples) | Estimates on a napkin: data per day, memory for pictures, requests per second |
+| 21.2 | [`part-21-system-design/ch02-examples`](part-21-system-design/ch02-examples) | Pages with a cursor, and functions that choose a transport and a background worker |
+| 21.3 | [`part-21-system-design/ch03-examples`](part-21-system-design/ch03-examples) | What to load ahead, and counting which posts were seen |
+| 21.3 | [`part-21-system-design/ch03-feed-start`](part-21-system-design/ch03-feed-start) | 🛠️ Lab: starter code |
+| 21.3 | [`part-21-system-design/ch03-feed-solution`](part-21-system-design/ch03-feed-solution) | 🛠️ Lab: finished |
+| 21.4 | [`part-21-system-design/ch04-examples`](part-21-system-design/ch04-examples) | Receipts with "up to", and the idea of the ratchet |
+| 21.4 | [`part-21-system-design/ch04-postoffice-start`](part-21-system-design/ch04-postoffice-start) | 🛠️ Lab: starter code |
+| 21.4 | [`part-21-system-design/ch04-postoffice-solution`](part-21-system-design/ch04-postoffice-solution) | 🛠️ Lab: finished |
+| 21.5 | [`part-21-system-design/ch05-examples`](part-21-system-design/ch05-examples) | The preload plan, and a pool of three players |
+| 21.6 | [`part-21-system-design/ch06-examples`](part-21-system-design/ch06-examples) | The car that glides, and the rhythm of positions |
+| 21.6 | [`part-21-system-design/ch06-trip-start`](part-21-system-design/ch06-trip-start) | 🛠️ Lab: starter code |
+| 21.6 | [`part-21-system-design/ch06-trip-solution`](part-21-system-design/ch06-trip-solution) | 🛠️ Lab: finished |
+| 21.7 | [`part-21-system-design/ch07-examples`](part-21-system-design/ch07-examples) | Merging two carts, and prices that changed |
+| 21.7 | [`part-21-system-design/ch07-payonce-start`](part-21-system-design/ch07-payonce-start) | 🛠️ Lab: starter code |
+| 21.7 | [`part-21-system-design/ch07-payonce-solution`](part-21-system-design/ch07-payonce-solution) | 🛠️ Lab: finished |
+| 21.8 | [`part-21-system-design/ch08-examples`](part-21-system-design/ch08-examples) | A small text CRDT, and merging by paragraphs |
+| 21.9 | [`part-21-system-design/ch09-examples`](part-21-system-design/ch09-examples) | The newest price per symbol, alarms, and limits |
+| 21.10 | [`part-21-system-design/ch10-examples`](part-21-system-design/ch10-examples) | A resumable upload, and when a photo is safe |
+| 21.11 | [`part-21-system-design/ch11-examples`](part-21-system-design/ch11-examples) | Licenses, progress across devices, and tidying up |
+| 21.12 | [`part-21-system-design/ch12-examples`](part-21-system-design/ch12-examples) | A pipeline with places to plug something in |
+| 21.12 | [`part-21-system-design/ch12-sharing-start`](part-21-system-design/ch12-sharing-start) | 🛠️ Lab: starter code |
+| 21.12 | [`part-21-system-design/ch12-sharing-solution`](part-21-system-design/ch12-sharing-solution) | 🛠️ Lab: finished |
+| 21.13 | [`part-21-system-design/ch13-examples`](part-21-system-design/ch13-examples) | When to send, and what the server can say |
+| 21.13 | [`part-21-system-design/ch13-blackbox-start`](part-21-system-design/ch13-blackbox-start) | 🛠️ Lab: starter code |
+| 21.13 | [`part-21-system-design/ch13-blackbox-solution`](part-21-system-design/ch13-blackbox-solution) | 🛠️ Lab: finished |
+| 21.14 | [`part-21-system-design/ch14-examples`](part-21-system-design/ch14-examples) | Groups by hash, and answers that stay frozen |
+| 21.15 | [`part-21-system-design/ch15-examples`](part-21-system-design/ch15-examples) | A queue with limits, and `If-Range` |
+| 21.16 | [`part-21-system-design/ch16-examples`](part-21-system-design/ch16-examples) | Blocks, a catalog, and a cleaner for unknown ones |
+| 21.17 | [`part-21-system-design/ch17-examples`](part-21-system-design/ch17-examples) | Who's affected by a change, forbidden arrows, mini apps |
 
 Run one module's tests with `./gradlew :part-01-kotlin-jvm:ch01-util-zoo-solution:test`.
